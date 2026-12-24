@@ -1,0 +1,25 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>PV • Joint bounds</title>
+<style>body{background:#f3f6f5;color:#16334a;font:17px/1.55 system-ui;margin:5% auto;padding:0 5%;max-width:830px}section{padding:24px;background:white;border-radius:16px;margin:18px 0}b,a{color:#006a61}h1{line-height:1.1;font-size:clamp(32px,6vw,58px);margin:14px 0}input{width:100%;accent-color:#00796d}select{padding:10px;max-width:100%;font-size:16px}i{display:block;height:17px;border-radius:3px;margin:8px 0 22px;background:#008577}small{display:block}strong{font-size:22px}</style>
+<b>PHOTOVOLTAICS　 /　 FFLS3　 •　 R01</b><h1>Can the combined output<br>clear the threshold?</h1>
+<p>Compare a shared solution with independently combined coefficient limits. Both bars use the same scale.</p>
+<section><label>Calibration <select id=caseSel><option>PVDAQ 2107 · meter ratio</option></select></label>
+<p><label>First share <b id=share></b><input id=z type=range min=0 max=1 step=.000001 value=.45></label>
+<label>Fuzzy cut α <b id=level></b><input id=alpha type=range min=0 max=1 step=.01 value=0></label>
+<div id=res aria-live=polite></div></section>
+<small>PVDAQ uses the R6R15 support. EIA uses U.S. 2024 shares and 2025/2024 growth with scenario radii 0.0025 and 0.01 at α = 0. Thresholds are illustrative. Bounds describe input sensitivity only. A sign warning blocks interpretation as positive factors.</small>
+<p><a href="https://github.com/shaikhamalkawi-ux/pv-ffls-dt-r6r1/tree/main/docs/ffls3">Data &amp; Python</a> · <a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01_a">EIA Table 1.1.A</a></p>
+<script>
+const D=[[2024, 1, 9504, 4726, 14230], [2024, 2, 12421, 5342, 17763], [2024, 3, 15798, 7113, 22911], [2024, 4, 18909, 7832, 26741], [2024, 5, 21957, 8539, 30496], [2024, 6, 24045, 8553, 32598], [2024, 7, 24122, 8778, 32901], [2024, 8, 23974, 8412, 32387], [2024, 9, 20203, 7511, 27714], [2024, 10, 19595, 6736, 26331], [2024, 11, 13705, 5393, 19098], [2024, 12, 12481, 4984, 17465], [2025, 1, 15622, 5414, 21036], [2025, 2, 16531, 5826, 22357], [2025, 3, 23555, 7988, 31544], [2025, 4, 26927, 8768, 35694], [2025, 5, 29931, 9306, 39236], [2025, 6, 32198, 9416, 41615], [2025, 7, 33713, 9847, 43560], [2025, 8, 32129, 9312, 41440], [2025, 9, 28335, 8126, 36461], [2025, 10, 24867, 7544, 32411], [2025, 11, 18457, 5955, 24412], [2025, 12, 15183, 5538, 20721], [2026, 1, 18322, 6019, 24341], [2026, 2, 21567, 6413, 27980], [2026, 3, 29301, 8892, 38193], [2026, 4, 30723, 9757, 40479], [2026, 5, 36012, 10671, 46683], [2026, 6, 38161, 10714, 48875], [2026, 7, 40729, 10912, 51641], [2026, 8, 38532, 10387, 48919], [2026, 9, 32775, 9286, 42061], [2026, 10, 28359, 8245, 36604]], sets=[[[.5599189509,.5829181333,.5994725884],[.3167777017,.3413565221,.3608617504],[.9529656413,.9561783139,.9588014057],[.9611794085,.9638788903,.9661525294]]]
+for(let i=0;i<12;i++)for(let j=i+1;j<12;j++){
+caseSel.add(new Option('EIA · months '+(i+1)+' and '+(j+1)))
+sets.push([i,j,i,j].map((t,k)=>{let [y,m,u,s,T]=D[t],x=k<2?u/(u+s):D[t+12][4]/T,r=k<2?.0025:.01;return [x-r,x,x+r]}))}
+function draw(){
+let k=caseSel.selectedIndex,x=+z.value,a=+alpha.value,t=k?1:.96
+share.textContent=x.toFixed(6);level.textContent=a.toFixed(2)
+let [P,Q,B,C]=sets[k].map(([l,m,h])=>[l+a*(m-l),h+a*(m-h)])
+if(P[1]>=Q[0]&&Q[1]>=P[0]){res.textContent='Stop • A singular calibration is possible.';return}
+function band(v){let L=[];for(let p of P)for(let q of Q)for(let b of B)for(let c of C)L.push(b+(v-p)*(c-b)/(q-p));return [Math.min(...L),Math.max(...L)]}
+let U=band(1),S=band(0),J=band(x),H=U.map((v,i)=>x*v+(1-x)*S[i]),w=H[1]-H[0],fmt=v=>v.toFixed(6)
+res.innerHTML='<strong>'+(Math.min(U[0],S[0])<=0?'Sign warning':'Positive factors')+' · threshold '+t+'</strong><p>'+[J,H].map(([l,h],i)=>(i?'Independent limits':'Joint solution')+'　'+fmt(l)+' – '+fmt(h)+' <b>'+(l>t?'Above':h<t?'Below':'Unresolved')+'</b><i style="background:'+(i?'#c78138':'#008577')+';width:'+(w>1e-12?100*(h-l)/w:0)+'%"></i>').join('')+'<small>Bar length shows interval width. Factor 1 ∈ ['+U.map(fmt)+'] · Factor 2 ∈ ['+S.map(fmt)+']</small>'}
+caseSel.onchange=()=>{z.value=caseSel.selectedIndex?.71669:.45;draw()};z.oninput=alpha.oninput=draw;draw()
+</script></html>
