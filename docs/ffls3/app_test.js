@@ -1,0 +1,5 @@
+const fs=require('fs'),assert=require('assert'),{resultN}=require('./nist_app.js');
+let d=fs.readFileSync('nist_monthly.csv','utf-8').trim().split('\n').slice(1).map(l=>l.split(',')).filter(x=>x[7]==='True').map(x=>[x[0],Number(x[1])/(+x[1]+ +x[3]),(+x[2]+ +x[4])/(+x[1]+ +x[3])]);let train=d.filter(x=>x[0].startsWith('2015')).map(x=>x.slice(1)),exact=JSON.parse(fs.readFileSync('nist_results.json'));let n=0;
+for(let sc of exact.scenarios){let r=resultN(train,exact.r,sc.h,exact.reference_share);assert.equal(r===null,sc.J===null);if(r)for(let k of ['J','H'])for(let j=0;j<2;j++){assert(Math.abs(r[k][j]-sc[k][j])<1e-9);n++}}
+for(let line of fs.readFileSync('nist_predictions.csv','utf-8').trim().split('\n').slice(1)){let [h,scale,label,p,b,u,s,l,v,L,V]=line.split(',');let r=resultN(train,exact.r,+h,+p);assert(r);for(let [a,b] of [[r.J[0],+l],[r.J[1],+v],[r.H[0],+L],[r.H[1],+V]]){assert(Math.abs(a-b)<1e-9);n++}}
+console.log('R02 app numerical parity:',n,'endpoint checks plus five scenario status checks');

@@ -1,0 +1,30 @@
+{
+  "source_sha256": {
+    "canopy15": "67d707b38f701debf3bec20d6d47bf214a07f77a2ba836181aa41747c57bff79",
+    "ground15": "b8d2ed17f796987dd5e7f3d67681263e017b7371fa8564b90890dd11eb6e5102",
+    "canopy16": "c6042e9da4864a29b6506e138e13d72b959445b22e5f3db91ab0ec0dd54231c4",
+    "ground16": "f12498294ad3bec41150a9263ac28344563bc24896d907a8b05576d18ae1abf8"
+  },
+  "years": {
+    "2015": {
+      "canopy_rows": 525600,
+      "ground_rows": 525588,
+      "common_labels": 525588,
+      "finite_labels": 455654,
+      "operating_labels": 150412,
+      "qualified_days": 253,
+      "retained_operating_labels": 150388,
+      "nonqualified_days": 112
+    },
+    "2016": {
+      "canopy_rows": 527040,
+      "ground_rows": 527040,
+      "common_labels": 527040,
+      "finite_labels": 473819,
+      "operating_labels": 192562,
+      "qualified_days": 323,
+      "retained_operating_labels": 192530,
+      "nonqualified_days": 43
+    }
+  }
+}

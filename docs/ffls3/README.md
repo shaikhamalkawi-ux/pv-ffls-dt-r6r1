@@ -1,15 +1,19 @@
-# When Can a PV Digital Twin Certify Growth?
-FFLS3 R01 • 25 December 2026 • conference research code
+# When Can a PV Digital Twin Certify a Ratio?
+FFLS3 R02 | 25 December 2026 | Manuscript companion (not submitted).
 
-[Open the calculator](https://shaikhamalkawi-ux.github.io/pv-ffls-dt-r6r1/ffls3/)
+[Interactive calculator](https://shaikhamalkawi-ux.github.io/pv-ffls-dt-r6r1/ffls3/)
 
-Run python audit.py then python verify.py with Python 3.9+ in this folder. The second script checks all 330 pair/radius classifications and interval widths against rational arithmetic. Run python plot.py with Matplotlib 3.7+ for the figure. Open index.html offline to use the embedded copy of the same data.
+## Reproduce
+Python 3.10+, pandas (2+), numpy, scipy, matplotlib. Run from this directory:
+- `python audit.py && python verify.py` — inherited EIA/PVDAQ two-row audit (330 classifications).
+- `python nist_poly.py && python nist_extra.py` — exact rational multi-row compatibility polygons, scenario and holdout tests, independent HiGHS LP checks and minimum feasible radius.
+- `python nist_plot.py` — NIST temporal figure.
+- `python nist_extract.py /path/to/raw` — rebuild NIST daily and monthly common-support records from files named `canopy15.zip`, `ground15.zip`, `canopy16.zip`, `ground16.zip`. Original archives have publisher names `Canopy-2015.zip`, `Ground-2015.zip`, `Canopy-2016.zip`, `Ground-2016.zip`. Hashes are pinned in the extractor and intake JSON. Data source: [NIST Campus Photovoltaic (PV) Arrays and Weather Station Data Sets](https://doi.org/10.18434/M3S67G); documentation [Boyd 2017](https://doi.org/10.6028/jres.122.040). Files were obtained from an existing verified copy of the public source. Original NIST license/terms: https://www.nist.gov/open/license. No raw ZIPs or private-drive links are redistributed here.
+- `node app_test.js` — floating point UI polygon parity with exact audit JSON.
 
-EIA Electric Power Monthly Table 1.1.A, 22 December 2026 release, January 2024 through October 2026. Columns in GWh are utility PV, estimated small-scale PV and estimated total PV. 2026 is preliminary. The live table changes.
-https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01_a
+`nist_daily.csv` and `nist_monthly.csv`: DC/AC sums in integer micro-kW-minute on matched operating support, plus retained minute counts and admission flags. To estimate kWh divide sums by 60,000,000. No imputation; both AC channels >=5 kW, both DC nonnegative, all four finite and <=520 kW. At least 60 minutes/day, 5 days/month. Ratios are on restricted support, not performance compliance or annual energy. The assumed coefficient box [0,1] and radii are modeling choices, not errors calibrated to instruments. No likelihood or predictive guarantee is implied. 2015 calibration; 2016 holdout. All response radii are reported, including infeasible cases. Daily coverage and incorrect decisions qualify the model's limitations.
 
-PVDAQ 2107 (doi:10.25984/1846021) uses only four triangles from the R6R15 supplement to Closure-Preserving Fuzzy Data Admission for AI-Ready PV Digital Twins. Original project at repository root.
+EIA Electric Power Monthly Table 1.1.A, 22 December 2026 release, January 2024 through October 2026. GWh, preliminary 2026 data. https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_1_01_a
+PVDAQ 2107 (doi:10.25984/1846021) uses four triangles from the original R6R15 supplement, not raw PVDAQ reconstruction. Original project repository root is preserved.
 
-Scenario radii describe input uncertainty only. The two pure factors are fitted parameters. Do not use them as category forecasts. The calculator uses floating point and a rounded default EIA share. Use verify.py for exact decisions at the training mean.
-
-CC0 1.0 applies to original code in this directory only. Source datasets retain their own terms.
+CC0 1.0 applies to original code only. Source datasets retain their source terms. All publication attribution and source references are in the manuscript.

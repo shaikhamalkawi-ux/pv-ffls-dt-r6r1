@@ -1,0 +1,71 @@
+{
+  "minimum_h_bracket": [
+    0.008502845764160155,
+    0.00850284606218338
+  ],
+  "minimum_h_branch_lp": [
+    0.008655250002966297,
+    0.008502845789116198
+  ],
+  "pair_summary": {
+    "0.001": {
+      "count": 45,
+      "J": {
+        "EMPTY": 8,
+        "BELOW": 36,
+        "UNRESOLVED": 1
+      },
+      "H": {
+        "EMPTY": 8,
+        "UNRESOLVED": 36,
+        "BELOW": 1
+      }
+    },
+    "0.0025": {
+      "count": 45,
+      "J": {
+        "UNRESOLVED": 4,
+        "BELOW": 40,
+        "EMPTY": 1
+      },
+      "H": {
+        "UNRESOLVED": 42,
+        "BELOW": 2,
+        "EMPTY": 1
+      }
+    },
+    "0.005": {
+      "count": 45,
+      "J": {
+        "UNRESOLVED": 9,
+        "BELOW": 35,
+        "EMPTY": 1
+      },
+      "H": {
+        "UNRESOLVED": 44,
+        "EMPTY": 1
+      }
+    },
+    "0.01": {
+      "count": 45,
+      "J": {
+        "UNRESOLVED": 32,
+        "BELOW": 13
+      },
+      "H": {
+        "UNRESOLVED": 45
+      }
+    },
+    "0.02": {
+      "count": 45,
+      "J": {
+        "UNRESOLVED": 45
+      },
+      "H": {
+        "UNRESOLVED": 45
+      }
+    }
+  },
+  "degenerate_LP_checks": 12,
+  "nested_query_checks": 598
+}

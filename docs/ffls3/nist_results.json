@@ -1,0 +1,159 @@
+{
+  "train_months": 10,
+  "test_months": 12,
+  "test_days": 323,
+  "reference_share": 0.4345606457706366,
+  "r": 0.0025,
+  "threshold": 0.9,
+  "scenarios": [
+    {
+      "h": 0.001,
+      "vertices": [
+        0,
+        0
+      ],
+      "J": null,
+      "H": null,
+      "u": null,
+      "s": null
+    },
+    {
+      "h": 0.0025,
+      "vertices": [
+        0,
+        0
+      ],
+      "J": null,
+      "H": null,
+      "u": null,
+      "s": null
+    },
+    {
+      "h": 0.005,
+      "vertices": [
+        0,
+        0
+      ],
+      "J": null,
+      "H": null,
+      "u": null,
+      "s": null
+    },
+    {
+      "h": 0.01,
+      "vertices": [
+        4,
+        4
+      ],
+      "J": [
+        0.8859715685677896,
+        0.8949201824861983
+      ],
+      "H": [
+        0.8407856959016441,
+        0.9407780867888851
+      ],
+      "u": [
+        0.8529600840398143,
+        0.9754661375804417
+      ],
+      "s": [
+        0.8314292371910613,
+        0.9141190620150473
+      ],
+      "monthly": {
+        "n": 12,
+        "J_coverage": 9,
+        "H_coverage": 12,
+        "J_binary": 9,
+        "H_binary": 0,
+        "J_correct_binary": 9,
+        "H_correct_binary": 0,
+        "component_both": 12,
+        "median_H_over_J": 9.618850050227373
+      },
+      "daily": {
+        "n": 323,
+        "J_coverage": 85,
+        "H_coverage": 280,
+        "J_binary": 223,
+        "H_binary": 0,
+        "J_correct_binary": 163,
+        "H_correct_binary": 0,
+        "component_both": 241,
+        "median_H_over_J": 8.115377914591138
+      }
+    },
+    {
+      "h": 0.02,
+      "vertices": [
+        5,
+        5
+      ],
+      "J": [
+        0.8759715685677896,
+        0.9049201824861983
+      ],
+      "H": [
+        0.772987369565557,
+        1.0
+      ],
+      "u": [
+        0.7384172602826578,
+        1.0
+      ],
+      "s": [
+        0.7995557520135966,
+        1.0
+      ],
+      "monthly": {
+        "n": 12,
+        "J_coverage": 12,
+        "H_coverage": 12,
+        "J_binary": 0,
+        "H_binary": 0,
+        "J_correct_binary": 0,
+        "H_correct_binary": 0,
+        "component_both": 12,
+        "median_H_over_J": 7.390746331695795
+      },
+      "daily": {
+        "n": 323,
+        "J_coverage": 230,
+        "H_coverage": 311,
+        "J_binary": 0,
+        "H_binary": 0,
+        "J_correct_binary": 0,
+        "H_correct_binary": 0,
+        "component_both": 296,
+        "median_H_over_J": 6.799451402402565
+      }
+    }
+  ],
+  "baselines": {
+    "monthly": {
+      "mean_MAE": 0.003262445506083195,
+      "ols_MAE": 0.0032664328940462286,
+      "pair_MAE": 0.004021069716709273
+    },
+    "daily": {
+      "mean_MAE": 0.023185226649420684,
+      "ols_MAE": 0.023711848076303065,
+      "pair_MAE": 0.02376291639529108
+    }
+  },
+  "lp_checks": 1056,
+  "pair_cases": 225,
+  "train_share_range": [
+    0.3721967072335709,
+    0.48089107075699594
+  ],
+  "test_share_range": [
+    0.3753605429389463,
+    0.481556554536824
+  ],
+  "anchors": [
+    "2015-01",
+    "2015-07"
+  ]
+}
