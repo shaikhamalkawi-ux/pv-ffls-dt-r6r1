@@ -1,0 +1,185 @@
+{
+  "source": "PVDAQ 2107 electrical v1",
+  "doi": "10.25984/1846021",
+  "sha256": "b85a74a334d8a3a62e398abb673d3a5abd25631aced657d36259cd5e84a9dffc",
+  "metadata_sha256": "17e4f7f448fcb2bec43f7610b40c1f7f4fc794ccc185e41dcde0514afba73ae5",
+  "nrows": 632952,
+  "first": "2017-11-01 00:00:00",
+  "last": "2023-11-07 23:55:00",
+  "grid_2019_plus": 170092,
+  "duplicate_rows_removed": 0,
+  "unique_grid": 170092,
+  "pairs": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      9,
+      10
+    ],
+    [
+      11,
+      12
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      19,
+      20
+    ],
+    [
+      21,
+      22
+    ],
+    [
+      23,
+      24
+    ]
+  ],
+  "rejected": [
+    {
+      "pair": "05-06",
+      "reason": "missing_required_column"
+    }
+  ],
+  "dc_proxy": "mean(V)*mean(I)/1000, not mean(VI)",
+  "metadata_reported_time_span": [
+    "2018-12-15 00:15:00",
+    "2023-11-15 12:21:50"
+  ],
+  "source_clock": "PST8PDT",
+  "header_aliases": {
+    "inv_15_ac_power_inv_149653": "inv_15_ac_power_iinv_149653"
+  },
+  "mapping": {
+    "1": [
+      "inv_01_dc_current_inv_149579",
+      "inv_01_dc_voltage_inv_149580",
+      "inv_01_ac_power_inv_149583"
+    ],
+    "2": [
+      "inv_02_dc_current_inv_149584",
+      "inv_02_dc_voltage_inv_149585",
+      "inv_02_ac_power_inv_149588"
+    ],
+    "3": [
+      "inv_03_dc_current_inv_149589",
+      "inv_03_dc_voltage_inv_149590",
+      "inv_03_ac_power_inv_149593"
+    ],
+    "4": [
+      "inv_04_dc_current_inv_149594",
+      "inv_04_dc_voltage_inv_149595",
+      "inv_04_ac_power_inv_149598"
+    ],
+    "7": [
+      "inv_07_dc_current_inv_149609",
+      "inv_07_dc_voltage_inv_149610",
+      "inv_07_ac_power_inv_149613"
+    ],
+    "8": [
+      "inv_08_dc_current_inv_149614",
+      "inv_08_dc_voltage_inv_149615",
+      "inv_08_ac_power_inv_149618"
+    ],
+    "9": [
+      "inv_09_dc_current_inv_149619",
+      "inv_09_dc_voltage_inv_149620",
+      "inv_09_ac_power_inv_149623"
+    ],
+    "10": [
+      "inv_10_dc_current_inv_149624",
+      "inv_10_dc_voltage_inv_149625",
+      "inv_10_ac_power_inv_149628"
+    ],
+    "11": [
+      "inv_11_dc_current_inv_149629",
+      "inv_11_dc_voltage_inv_149630",
+      "inv_11_ac_power_inv_149633"
+    ],
+    "12": [
+      "inv_12_dc_current_inv_149634",
+      "inv_12_dc_voltage_inv_149635",
+      "inv_12_ac_power_inv_149638"
+    ],
+    "13": [
+      "inv_13_dc_current_inv_149639",
+      "inv_13_dc_voltage_inv_149640",
+      "inv_13_ac_power_inv_149643"
+    ],
+    "14": [
+      "inv_14_dc_current_inv_149644",
+      "inv_14_dc_voltage_inv_149645",
+      "inv_14_ac_power_inv_149648"
+    ],
+    "15": [
+      "inv_15_dc_current_inv_149649",
+      "inv_15_dc_voltage_inv_149650",
+      "inv_15_ac_power_inv_149653"
+    ],
+    "16": [
+      "inv_16_dc_current_inv_149654",
+      "inv_16_dc_voltage_inv_149655",
+      "inv_16_ac_power_inv_149658"
+    ],
+    "17": [
+      "inv_17_dc_current_inv_149659",
+      "inv_17_dc_voltage_inv_149660",
+      "inv_17_ac_power_inv_149663"
+    ],
+    "18": [
+      "inv_18_dc_current_inv_149664",
+      "inv_18_dc_voltage_inv_149665",
+      "inv_18_ac_power_inv_149668"
+    ],
+    "19": [
+      "inv_19_dc_current_inv_149669",
+      "inv_19_dc_voltage_inv_149670",
+      "inv_19_ac_power_inv_149673"
+    ],
+    "20": [
+      "inv_20_dc_current_inv_149674",
+      "inv_20_dc_voltage_inv_149675",
+      "inv_20_ac_power_inv_149678"
+    ],
+    "21": [
+      "inv_21_dc_current_inv_149679",
+      "inv_21_dc_voltage_inv_149680",
+      "inv_21_ac_power_inv_149683"
+    ],
+    "22": [
+      "inv_22_dc_current_inv_149684",
+      "inv_22_dc_voltage_inv_149685",
+      "inv_22_ac_power_inv_149688"
+    ],
+    "23": [
+      "inv_23_dc_current_inv_149689",
+      "inv_23_dc_voltage_inv_149690",
+      "inv_23_ac_power_inv_149693"
+    ],
+    "24": [
+      "inv_24_dc_current_inv_149694",
+      "inv_24_dc_voltage_inv_149695",
+      "inv_24_ac_power_inv_149698"
+    ]
+  }
+}
