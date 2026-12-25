@@ -1,0 +1,17 @@
+cohort,method,n,frozen_issued,frozen_wrong,frozen_covered,local_issued,local_wrong,local_covered
+Weather,joint,300,300,0,0,300,0,297
+Weather,load,300,300,0,123,300,0,296
+Weather,load_cal90,300,300,0,193,300,0,296
+Weather,marginal,300,300,0,300,300,0,300
+Weather,median90,300,300,0,288,300,0,260
+Weather,ols90,300,300,0,208,300,0,250
+Weather,load_share_ols90,300,300,0,221,300,0,264
+Weather,temp,300,300,0,0,271,0,267
+Weather,state,300,300,0,132,227,0,227
+DC-only,joint,585,585,0,0,585,0,582
+DC-only,load,585,585,0,120,585,0,582
+DC-only,load_cal90,585,585,0,358,585,0,582
+DC-only,marginal,585,585,0,585,585,0,585
+DC-only,median90,585,585,0,566,585,0,512
+DC-only,ols90,585,585,0,469,585,0,497
+DC-only,load_share_ols90,585,585,0,520,585,0,519
