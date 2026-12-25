@@ -1,0 +1,1140 @@
+{
+  "DOI_PVDAQ": "10.25984/1846021",
+  "DOI_SolarMagix": "10.17632/4zgsckxpdy.2",
+  "solar_source_sha256": "c43d64b2d87d83cfbcec9931dd04a3b003c39b5642d629058feff5633dbd3ffb",
+  "pvdaq_base": "https://oedi-data-lake.s3.amazonaws.com/",
+  "direct_1278_files": [
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=1/system_1278__date_2013_01_01.csv",
+      "bytes": 16731,
+      "sha256": "b32ca6211bb81b56911043e02951d57a699306e1f8fcee8ae71f5bbf9602b98b",
+      "file": "system_1278__date_2013_01_01.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=10/system_1278__date_2013_01_10.csv",
+      "bytes": 16697,
+      "sha256": "84a71ebbd95cbbc00aee6f1631cb3145e3d7d88f258dea570051fcef05757308",
+      "file": "system_1278__date_2013_01_10.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=11/system_1278__date_2013_01_11.csv",
+      "bytes": 16566,
+      "sha256": "c77fcb37bb33f042b3ebf7e2382fa367e193d02832c51341cf7899baf64ace18",
+      "file": "system_1278__date_2013_01_11.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=12/system_1278__date_2013_01_12.csv",
+      "bytes": 16658,
+      "sha256": "96fd24f274bfd2209103d08de18b81d041122be0066487e2addff165677e3d25",
+      "file": "system_1278__date_2013_01_12.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=13/system_1278__date_2013_01_13.csv",
+      "bytes": 16688,
+      "sha256": "c9d4c4e64378d1c608191fc5e123de26837b415d4a094a5a3c2207db4ed25d75",
+      "file": "system_1278__date_2013_01_13.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=14/system_1278__date_2013_01_14.csv",
+      "bytes": 16813,
+      "sha256": "186842f5364e5bac3125f995fab75ebc17f3b030c0338160156c1373853b9fc9",
+      "file": "system_1278__date_2013_01_14.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=15/system_1278__date_2013_01_15.csv",
+      "bytes": 16707,
+      "sha256": "8c800f4f57ce505a03fde1678b53b1670500c4e0bf860a896671033210e9c104",
+      "file": "system_1278__date_2013_01_15.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=16/system_1278__date_2013_01_16.csv",
+      "bytes": 16963,
+      "sha256": "d1ff6a368732895f3c3c765abd0b3886d8682e1f735f4418ac5b1bd3b2317c82",
+      "file": "system_1278__date_2013_01_16.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=17/system_1278__date_2013_01_17.csv",
+      "bytes": 16933,
+      "sha256": "7d4899f4ea985c55968dd3072a7905297d11baea223b3a360ee91f5353882d0e",
+      "file": "system_1278__date_2013_01_17.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=18/system_1278__date_2013_01_18.csv",
+      "bytes": 16898,
+      "sha256": "dfed64f48e94487f287bfd18be577281c67e00ebada28756656e4fdf00226080",
+      "file": "system_1278__date_2013_01_18.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=19/system_1278__date_2013_01_19.csv",
+      "bytes": 16945,
+      "sha256": "073cbe2c8673b1e683748a36c1292a5306f6579a33005662201d0a431a4a9f2b",
+      "file": "system_1278__date_2013_01_19.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=2/system_1278__date_2013_01_02.csv",
+      "bytes": 17005,
+      "sha256": "31f9237a360a02deed811a9c74192f7351cc660ee433e2cf03baeb512129467a",
+      "file": "system_1278__date_2013_01_02.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=20/system_1278__date_2013_01_20.csv",
+      "bytes": 16851,
+      "sha256": "016648efb287b4744c47a09e7d67964203b6d584f33248150572e64aacce57b9",
+      "file": "system_1278__date_2013_01_20.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=21/system_1278__date_2013_01_21.csv",
+      "bytes": 16989,
+      "sha256": "013908f72e594592ef1aac37b8eb1319f5d6936534109055af97bafbabaf3f1d",
+      "file": "system_1278__date_2013_01_21.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=22/system_1278__date_2013_01_22.csv",
+      "bytes": 17143,
+      "sha256": "95b28d291373db778747ff2b0e571168cc59a54c963f1644fe91437eb42edab2",
+      "file": "system_1278__date_2013_01_22.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=23/system_1278__date_2013_01_23.csv",
+      "bytes": 16979,
+      "sha256": "5d4e390dcb960660d99060cca8a1d61c28e647c52f788c7bff10d81531e60f21",
+      "file": "system_1278__date_2013_01_23.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=24/system_1278__date_2013_01_24.csv",
+      "bytes": 17067,
+      "sha256": "f6995326b2b8a7e6e143d0b6b2f7392f2c4c85959ab2bb26cb7d84a86ae37ee2",
+      "file": "system_1278__date_2013_01_24.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=25/system_1278__date_2013_01_25.csv",
+      "bytes": 17032,
+      "sha256": "a1bdd14f9499e7e0b904ae8573945ce7d1202cb33eaf3778756f0fa9f63db31d",
+      "file": "system_1278__date_2013_01_25.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=26/system_1278__date_2013_01_26.csv",
+      "bytes": 16903,
+      "sha256": "c374ba547ae65aa85792d2cdf13583e9786a4ae90f6e79bcbcfb0d0a1c882ac0",
+      "file": "system_1278__date_2013_01_26.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=27/system_1278__date_2013_01_27.csv",
+      "bytes": 16983,
+      "sha256": "2af459316a06e6dcdb7fa75838e609ea16aa579c3126336bafed931c3af45ced",
+      "file": "system_1278__date_2013_01_27.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=28/system_1278__date_2013_01_28.csv",
+      "bytes": 16732,
+      "sha256": "77b2f5b2c12b2b51cd6f97225212501f99696001a2c0566a4607a6e86f71daf2",
+      "file": "system_1278__date_2013_01_28.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=29/system_1278__date_2013_01_29.csv",
+      "bytes": 16870,
+      "sha256": "3d015474a2c32e10bddc6b11479a0f8e6877d89c400955c0311133decf1b3fe3",
+      "file": "system_1278__date_2013_01_29.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=3/system_1278__date_2013_01_03.csv",
+      "bytes": 16878,
+      "sha256": "12a62befa98ebac81b9247e026657facd84179617cd0e55255de82f0b2a8c14a",
+      "file": "system_1278__date_2013_01_03.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=30/system_1278__date_2013_01_30.csv",
+      "bytes": 17057,
+      "sha256": "96667d309f6db8c73aeb4dba4206c6fa32c5f3284d93d7255f17dd5cd2f16185",
+      "file": "system_1278__date_2013_01_30.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=31/system_1278__date_2013_01_31.csv",
+      "bytes": 17103,
+      "sha256": "87848e1bc44f41f2bfa6607984e3466fac40757e6abec3f37441869912d8f132",
+      "file": "system_1278__date_2013_01_31.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=4/system_1278__date_2013_01_04.csv",
+      "bytes": 16838,
+      "sha256": "6179049869c3b815d0b83507b5b78777d55e5576b4aa17a0385097a25b968935",
+      "file": "system_1278__date_2013_01_04.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=5/system_1278__date_2013_01_05.csv",
+      "bytes": 16828,
+      "sha256": "b8afb40b41be8a29e86c6eb8f73f2a0d305cfd565896bc758c98916d0be6246e",
+      "file": "system_1278__date_2013_01_05.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=6/system_1278__date_2013_01_06.csv",
+      "bytes": 16850,
+      "sha256": "5975bfb28c08af234e2b355c7945a70ae851472cf0703faaf54b8bc124ed0aeb",
+      "file": "system_1278__date_2013_01_06.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=7/system_1278__date_2013_01_07.csv",
+      "bytes": 16838,
+      "sha256": "7ca23094b5146f7cb57231dd2c8091eb83028a6c0c38389352bd8e2606eb1379",
+      "file": "system_1278__date_2013_01_07.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=8/system_1278__date_2013_01_08.csv",
+      "bytes": 16806,
+      "sha256": "8d78d660bd91b09eceec4bd77c16fecac22af40c31156f650c587283c53b15ff",
+      "file": "system_1278__date_2013_01_08.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=1/day=9/system_1278__date_2013_01_09.csv",
+      "bytes": 17047,
+      "sha256": "9fcaf855a78a3674f725763e5e83311442dd26f7dbdb7684b00e27ed29de2d82",
+      "file": "system_1278__date_2013_01_09.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=1/system_1278__date_2013_02_01.csv",
+      "bytes": 17065,
+      "sha256": "e641a9ce9dbb5412a624ae141de603993c8c14d311a9a36ff3f407ec0ab7e822",
+      "file": "system_1278__date_2013_02_01.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=10/system_1278__date_2013_02_10.csv",
+      "bytes": 16744,
+      "sha256": "8be5bab76a410c32267b8e055f030074617fa83c59242c653bb0f14a2af0a8b8",
+      "file": "system_1278__date_2013_02_10.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=11/system_1278__date_2013_02_11.csv",
+      "bytes": 16895,
+      "sha256": "95df915c85b8ad4aa069d7c2a2b7718ba2f001f3cc33d04348d1380a49ef6971",
+      "file": "system_1278__date_2013_02_11.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=12/system_1278__date_2013_02_12.csv",
+      "bytes": 16913,
+      "sha256": "e14e690adb3a116d8096efdfeafe75d065a02a9d27cdb6791b649ced9e617671",
+      "file": "system_1278__date_2013_02_12.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=13/system_1278__date_2013_02_13.csv",
+      "bytes": 16989,
+      "sha256": "8fc6afcbf1fde36988092b57fd955e73ae371ff752e5083f18a53070cb99bcae",
+      "file": "system_1278__date_2013_02_13.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=14/system_1278__date_2013_02_14.csv",
+      "bytes": 16960,
+      "sha256": "66effa71b9621903f33892afd87a20808f6043c326c82e7ebb078d7e59da88bf",
+      "file": "system_1278__date_2013_02_14.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=15/system_1278__date_2013_02_15.csv",
+      "bytes": 16894,
+      "sha256": "43211461e542070ce88fb7d71b0802b8d02f6bbad5b1e977fb373a616f93b271",
+      "file": "system_1278__date_2013_02_15.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=16/system_1278__date_2013_02_16.csv",
+      "bytes": 17077,
+      "sha256": "e152a7ef48de7e39622b4cd8a12aa0cffa26e4be7bc121084cdb98c4440d34c8",
+      "file": "system_1278__date_2013_02_16.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=17/system_1278__date_2013_02_17.csv",
+      "bytes": 17056,
+      "sha256": "775d401642e681e669eec09d08a4676625782ed7164b75faaf93ecab835cca92",
+      "file": "system_1278__date_2013_02_17.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=18/system_1278__date_2013_02_18.csv",
+      "bytes": 17100,
+      "sha256": "2e873611036d85fb4e6193f69313d4c3f478c6c43e1fedcd922b59c2187b81e4",
+      "file": "system_1278__date_2013_02_18.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=19/system_1278__date_2013_02_19.csv",
+      "bytes": 16897,
+      "sha256": "ebc391c09a3a4097f29636db1b8bb2b24e44d00c999dcf4f4b51d9b25e2a2903",
+      "file": "system_1278__date_2013_02_19.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=2/system_1278__date_2013_02_02.csv",
+      "bytes": 17098,
+      "sha256": "73be1f4439a1c9d4019fdebc0c7dc46cd2332ae53c0d704cdd8c1db4364afcce",
+      "file": "system_1278__date_2013_02_02.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=20/system_1278__date_2013_02_20.csv",
+      "bytes": 16834,
+      "sha256": "7f9738025e614e7def2ca97d9baa2ec9cea397845d52226b58988e691e4ea8a8",
+      "file": "system_1278__date_2013_02_20.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=21/system_1278__date_2013_02_21.csv",
+      "bytes": 17034,
+      "sha256": "8b1c07797b6addeb94f3003a0c19614e6679e2db7f78808a172776269b55c3c5",
+      "file": "system_1278__date_2013_02_21.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=22/system_1278__date_2013_02_22.csv",
+      "bytes": 16937,
+      "sha256": "c039b42afe0986c1ce5aee518e388ef269055f7f7c3ee63cff817c6405b06b0f",
+      "file": "system_1278__date_2013_02_22.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=23/system_1278__date_2013_02_23.csv",
+      "bytes": 17033,
+      "sha256": "9731e7ff5c2d266ee241b2819b1c0b3b9866480fc353e7c0a042dcec16cdee05",
+      "file": "system_1278__date_2013_02_23.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=24/system_1278__date_2013_02_24.csv",
+      "bytes": 16950,
+      "sha256": "8e888016a059859e5fbce2f37050eb25e8d0041644244821f04fb37b869c4390",
+      "file": "system_1278__date_2013_02_24.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=25/system_1278__date_2013_02_25.csv",
+      "bytes": 17172,
+      "sha256": "43121d5353d5c60e739b7824b33b7b7c80fe08180e9f862dc84ea3bc97430df8",
+      "file": "system_1278__date_2013_02_25.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=26/system_1278__date_2013_02_26.csv",
+      "bytes": 16908,
+      "sha256": "36e293e692b66d98f51d48969cb29e6bb00efb9a21f3355149f52ceba2434a25",
+      "file": "system_1278__date_2013_02_26.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=27/system_1278__date_2013_02_27.csv",
+      "bytes": 17042,
+      "sha256": "d942479fe46d12b7d9041ca48ffebc79204e359b230ebc252ea5364f6d27f909",
+      "file": "system_1278__date_2013_02_27.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=28/system_1278__date_2013_02_28.csv",
+      "bytes": 17238,
+      "sha256": "acddc4a8d967a97391336634901626a949080cde09520aaa3b47baf23271a3c8",
+      "file": "system_1278__date_2013_02_28.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=3/system_1278__date_2013_02_03.csv",
+      "bytes": 16980,
+      "sha256": "48335917ff680ad241981b1793f043896ae73036abaf4dc59666ab7cec9bfab2",
+      "file": "system_1278__date_2013_02_03.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=4/system_1278__date_2013_02_04.csv",
+      "bytes": 17047,
+      "sha256": "2137c4758a85c60a1585e9dc74200051602bd83a0f1a2caa90bab9b031288515",
+      "file": "system_1278__date_2013_02_04.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=5/system_1278__date_2013_02_05.csv",
+      "bytes": 16913,
+      "sha256": "e2c46258bf05923009c52290ef879f368a7555447c498b01af31b59264f3b83c",
+      "file": "system_1278__date_2013_02_05.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=6/system_1278__date_2013_02_06.csv",
+      "bytes": 17037,
+      "sha256": "e4ee5ddcf887d0bd91a97f26b56d1ffbd9d219b2697ab326fc27f7bd7ff3ee4b",
+      "file": "system_1278__date_2013_02_06.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=7/system_1278__date_2013_02_07.csv",
+      "bytes": 16904,
+      "sha256": "4192476fa9752e930cf58814c08739a45ca33b93887b46f2b1adaa6caa808728",
+      "file": "system_1278__date_2013_02_07.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=8/system_1278__date_2013_02_08.csv",
+      "bytes": 16760,
+      "sha256": "daa6aade057f97ce42cbf2009a21322c3256684260b106f60bd613cea78ae215",
+      "file": "system_1278__date_2013_02_08.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=2/day=9/system_1278__date_2013_02_09.csv",
+      "bytes": 16794,
+      "sha256": "eaee6b5db5e699836960786db266683fa128b725e6162ffd5869e17c325a5564",
+      "file": "system_1278__date_2013_02_09.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=1/system_1278__date_2013_03_01.csv",
+      "bytes": 17064,
+      "sha256": "cb8225aa011b57d180346a1692b8cae0dee4af951f87b6dabf07385c0952bf44",
+      "file": "system_1278__date_2013_03_01.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=10/system_1278__date_2013_03_10.csv",
+      "bytes": 17081,
+      "sha256": "b27ee28448e9e88c307cf0a5cbe6e9cb4ede195fd3021e1142306b609ee3e6ff",
+      "file": "system_1278__date_2013_03_10.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=11/system_1278__date_2013_03_11.csv",
+      "bytes": 17365,
+      "sha256": "f7af53224e5757f933742233272098282e6ba2f6c3d399231058f064360973e5",
+      "file": "system_1278__date_2013_03_11.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=12/system_1278__date_2013_03_12.csv",
+      "bytes": 17336,
+      "sha256": "53ac44432c0b1286f7bd0c1987103a7a21303c2e8abb1a9a1548a8d167a7c57f",
+      "file": "system_1278__date_2013_03_12.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=13/system_1278__date_2013_03_13.csv",
+      "bytes": 17424,
+      "sha256": "881f82670b5533900ac521274a956b44526e4969eb8f8b2fab22464d7ac9f320",
+      "file": "system_1278__date_2013_03_13.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=14/system_1278__date_2013_03_14.csv",
+      "bytes": 17381,
+      "sha256": "369e28f76584e1b2f7a436f03c7ba8d30bf302d8523ab2465d738e11116a3105",
+      "file": "system_1278__date_2013_03_14.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=15/system_1278__date_2013_03_15.csv",
+      "bytes": 17297,
+      "sha256": "f959a1204dee272bc6de415c414216f3c93598b3c7ec6150079ca491e9f098dd",
+      "file": "system_1278__date_2013_03_15.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=16/system_1278__date_2013_03_16.csv",
+      "bytes": 17164,
+      "sha256": "0d95a3dd79f3f7a710ce5c22e74363419fc43ebfb13c9da29944a2fcc3416cb2",
+      "file": "system_1278__date_2013_03_16.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=17/system_1278__date_2013_03_17.csv",
+      "bytes": 17171,
+      "sha256": "4cc72cd90fadd2a9923809ae0660f031bfa9630735434f9cf9a57f4ca2a005b8",
+      "file": "system_1278__date_2013_03_17.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=18/system_1278__date_2013_03_18.csv",
+      "bytes": 17183,
+      "sha256": "901c2ebf21fab44b355fd67d3ea18803e447761001457a47e1462fb28e2a8688",
+      "file": "system_1278__date_2013_03_18.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=19/system_1278__date_2013_03_19.csv",
+      "bytes": 17427,
+      "sha256": "1a0fa9d8ee5f52f571747590a5c183cb0a432f9d0a5a8806e74ad8caa4de0eb1",
+      "file": "system_1278__date_2013_03_19.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=2/system_1278__date_2013_03_02.csv",
+      "bytes": 17325,
+      "sha256": "22e786b6b680f541a6a97c8f59b63d27ff114bc9ea2c175f72e44471eb609b11",
+      "file": "system_1278__date_2013_03_02.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=20/system_1278__date_2013_03_20.csv",
+      "bytes": 17189,
+      "sha256": "8f55625fe089bc050c0c2b6213357d5f3053d71909e2c6e47c1f031f6544b46e",
+      "file": "system_1278__date_2013_03_20.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=21/system_1278__date_2013_03_21.csv",
+      "bytes": 17339,
+      "sha256": "32c5085f44507d89c9062c40e2369d4dd52d10ffd693cefa7c8777ef59459162",
+      "file": "system_1278__date_2013_03_21.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=22/system_1278__date_2013_03_22.csv",
+      "bytes": 17189,
+      "sha256": "716ab6020de015923c28a7a7f488541a5343af8c7603129c1813d3d87f00c1ad",
+      "file": "system_1278__date_2013_03_22.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=23/system_1278__date_2013_03_23.csv",
+      "bytes": 17165,
+      "sha256": "a7279f76d15e4d956201bda623d8bd3da9fd75eaa5c7a21dbc593b5bb1bf2b6b",
+      "file": "system_1278__date_2013_03_23.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=24/system_1278__date_2013_03_24.csv",
+      "bytes": 17295,
+      "sha256": "3befab48c5b3347fe4b7907023b2e15c0e05bd9464ebe22f46cab6c7a59d65b7",
+      "file": "system_1278__date_2013_03_24.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=25/system_1278__date_2013_03_25.csv",
+      "bytes": 17597,
+      "sha256": "58261db2a33ba550c5d853201b62887f25e5d9ed101542ff86a195e630f24998",
+      "file": "system_1278__date_2013_03_25.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=26/system_1278__date_2013_03_26.csv",
+      "bytes": 17492,
+      "sha256": "f9ae95343080d4ed14d063a0a04d9454ec8773f57732cf8cff44bb40cc1bf5db",
+      "file": "system_1278__date_2013_03_26.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=27/system_1278__date_2013_03_27.csv",
+      "bytes": 17287,
+      "sha256": "ee059f63d6b20bbc00af98f5d67ad60aa12f219a6ed37e8036edb4dd70b9d4ac",
+      "file": "system_1278__date_2013_03_27.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=28/system_1278__date_2013_03_28.csv",
+      "bytes": 17181,
+      "sha256": "0df8d15d95307f657a5c834bfd9548d5e37a5e9cbd3474597b65476ca990bd36",
+      "file": "system_1278__date_2013_03_28.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=29/system_1278__date_2013_03_29.csv",
+      "bytes": 17285,
+      "sha256": "a311919097f496f0de81d8b838f6991a11d060cfaeb554abc18412ef355011fc",
+      "file": "system_1278__date_2013_03_29.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=3/system_1278__date_2013_03_03.csv",
+      "bytes": 17220,
+      "sha256": "d54bc0e101e7b3b720be5f1a6034506515bf20868a5842fade1a4697253838d7",
+      "file": "system_1278__date_2013_03_03.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=30/system_1278__date_2013_03_30.csv",
+      "bytes": 17286,
+      "sha256": "94a3c0633b8cfce0a7c57b871a0262a0be2ce2486d5d4556d70dcd63335bcb2b",
+      "file": "system_1278__date_2013_03_30.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=31/system_1278__date_2013_03_31.csv",
+      "bytes": 17321,
+      "sha256": "2fcb92ecacb4607a7a4ef4610d3752c3d23b0d7088da357e666c495565a9c4e3",
+      "file": "system_1278__date_2013_03_31.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=4/system_1278__date_2013_03_04.csv",
+      "bytes": 17050,
+      "sha256": "e107828f0b4a5aa07ac657ec831c83dc9858e8478093aa245f3c637acf48ec63",
+      "file": "system_1278__date_2013_03_04.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=5/system_1278__date_2013_03_05.csv",
+      "bytes": 17106,
+      "sha256": "62d4c1d716ef9b85d427063ba306e63c5c4dd5fb1b023363688082cf06b97788",
+      "file": "system_1278__date_2013_03_05.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=6/system_1278__date_2013_03_06.csv",
+      "bytes": 17127,
+      "sha256": "2d49dcc7091cf68fb30b8e4ffd099a881d9505555d34b14250ea8eb0a5c72186",
+      "file": "system_1278__date_2013_03_06.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=7/system_1278__date_2013_03_07.csv",
+      "bytes": 17216,
+      "sha256": "76143a74440c3a344693dea85639f519fe6e1d79d0df0af6f156b273adefeca3",
+      "file": "system_1278__date_2013_03_07.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=8/system_1278__date_2013_03_08.csv",
+      "bytes": 17005,
+      "sha256": "ea2bd0cb8d78b7451c6991058fbb59f7afd685bbfd4396077fc4660fc0c9e3a2",
+      "file": "system_1278__date_2013_03_08.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=3/day=9/system_1278__date_2013_03_09.csv",
+      "bytes": 17153,
+      "sha256": "d98d93fc7d2190363ce07db763a824a5b6cc1408cc1ec843afd9ae7f33bb848e",
+      "file": "system_1278__date_2013_03_09.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=1/system_1278__date_2013_04_01.csv",
+      "bytes": 17133,
+      "sha256": "cf82a3be67c8d45bc16e9c481e5b7fc5f7682a4a75afb18db0c74b4c150e2957",
+      "file": "system_1278__date_2013_04_01.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=10/system_1278__date_2013_04_10.csv",
+      "bytes": 17484,
+      "sha256": "44725b74fa2d750c5978f74e79c788f8cc6fdc76fff977927faca42d3f697d56",
+      "file": "system_1278__date_2013_04_10.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=11/system_1278__date_2013_04_11.csv",
+      "bytes": 17634,
+      "sha256": "b7413406153e218e4312903374ea92c73ad4e67d93a33eb9a08dae6d07bfbeb0",
+      "file": "system_1278__date_2013_04_11.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=12/system_1278__date_2013_04_12.csv",
+      "bytes": 17555,
+      "sha256": "e8637e13207ed6aab39fb731764faca67fab2c3867ccb36c137510d61693bfe1",
+      "file": "system_1278__date_2013_04_12.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=13/system_1278__date_2013_04_13.csv",
+      "bytes": 17550,
+      "sha256": "46d04f83845a04f2af3e448563f7015f13463f0f32297b2fa36796b3eba91675",
+      "file": "system_1278__date_2013_04_13.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=14/system_1278__date_2013_04_14.csv",
+      "bytes": 17646,
+      "sha256": "2cbd48172dc9f311bde7e571f74bb5e7d2e890a59fb1f30b521e609cd7103bca",
+      "file": "system_1278__date_2013_04_14.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=15/system_1278__date_2013_04_15.csv",
+      "bytes": 17261,
+      "sha256": "7072cd155a55911837e02a0ae757fb29606c259fb44f29e8b2e3ebb71c907963",
+      "file": "system_1278__date_2013_04_15.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=16/system_1278__date_2013_04_16.csv",
+      "bytes": 17205,
+      "sha256": "5d527e7df82b30ca846e7093bf6be22f62603fd05380011055a2e17140220103",
+      "file": "system_1278__date_2013_04_16.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=17/system_1278__date_2013_04_17.csv",
+      "bytes": 17380,
+      "sha256": "7929c395abf3e56a68786504c025718d59c51aac7c083dd19749484f55b8a847",
+      "file": "system_1278__date_2013_04_17.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=18/system_1278__date_2013_04_18.csv",
+      "bytes": 17256,
+      "sha256": "843262484756bd4a87625e632a4f422885dfe12edb73db45d00b6800ed28fd3d",
+      "file": "system_1278__date_2013_04_18.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=19/system_1278__date_2013_04_19.csv",
+      "bytes": 17426,
+      "sha256": "675edbe2fcb1d4d2fbaea1a133d066942c6dd4dea4ba77a85b64a0c14cab059b",
+      "file": "system_1278__date_2013_04_19.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=2/system_1278__date_2013_04_02.csv",
+      "bytes": 17275,
+      "sha256": "01ee5074441f914f9dfd1e209303b996e3be5ef1325c2bcf540507e4290825b5",
+      "file": "system_1278__date_2013_04_02.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=20/system_1278__date_2013_04_20.csv",
+      "bytes": 17392,
+      "sha256": "1461ad2db6d71c52334653017d9df8444ce880e3600394df384179165e300baa",
+      "file": "system_1278__date_2013_04_20.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=21/system_1278__date_2013_04_21.csv",
+      "bytes": 17623,
+      "sha256": "ca81f3f2d5dea8984077aaaf75c88900bb3e249b399058fc72b5d818a5bd8182",
+      "file": "system_1278__date_2013_04_21.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=22/system_1278__date_2013_04_22.csv",
+      "bytes": 17655,
+      "sha256": "153fcb8ba5dda6faee722bd148aafda65103b5e507ffc4b1af8a66110d4291c3",
+      "file": "system_1278__date_2013_04_22.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=23/system_1278__date_2013_04_23.csv",
+      "bytes": 17301,
+      "sha256": "a132366bf17d4cb474b03e158ab2657d973d1c0e438728cbe4d4ccc28fd6f38a",
+      "file": "system_1278__date_2013_04_23.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=24/system_1278__date_2013_04_24.csv",
+      "bytes": 17377,
+      "sha256": "94e9be29b507456aeede5f58bb4df76e3c5b8871801946d4063c4f50932ab477",
+      "file": "system_1278__date_2013_04_24.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=25/system_1278__date_2013_04_25.csv",
+      "bytes": 17321,
+      "sha256": "0c98901e72ebf815017057e8934a57b0c049a934c1fe95759737298282c9dd5d",
+      "file": "system_1278__date_2013_04_25.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=26/system_1278__date_2013_04_26.csv",
+      "bytes": 17699,
+      "sha256": "a15e4283830fd6028a53e5d58cf365973d2a7a37b88eec0fee161641b6363f23",
+      "file": "system_1278__date_2013_04_26.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=27/system_1278__date_2013_04_27.csv",
+      "bytes": 17832,
+      "sha256": "97fb98dfa26ca592633f3b74232c56110a8cbccde9d33d563893bf1533df3b58",
+      "file": "system_1278__date_2013_04_27.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=28/system_1278__date_2013_04_28.csv",
+      "bytes": 17765,
+      "sha256": "aac89a43de9b289a1b283dba89686b1dca678dd5de59a0e28a0602b98d59ed88",
+      "file": "system_1278__date_2013_04_28.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=29/system_1278__date_2013_04_29.csv",
+      "bytes": 17747,
+      "sha256": "88a47e548d7b15c34af84aafb2f6dd67ea47f01763749184018fc5b26f214d6a",
+      "file": "system_1278__date_2013_04_29.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=3/system_1278__date_2013_04_03.csv",
+      "bytes": 17476,
+      "sha256": "58035e3eeb55020d6709a339e88d3a701da6f3d12fe2466908b7dc4c131684f7",
+      "file": "system_1278__date_2013_04_03.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=30/system_1278__date_2013_04_30.csv",
+      "bytes": 17639,
+      "sha256": "bb5972af56b6ceffebcd6ae09fd98d57b6aca2fc000a387da01a68b3b2a808bc",
+      "file": "system_1278__date_2013_04_30.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=4/system_1278__date_2013_04_04.csv",
+      "bytes": 17433,
+      "sha256": "f5b67b46c02b2b0e1ac2b8b15e8856f6946eddfe8a093eedc246d46fcdf19ca0",
+      "file": "system_1278__date_2013_04_04.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=5/system_1278__date_2013_04_05.csv",
+      "bytes": 17394,
+      "sha256": "5f9a0c798eef2370d38596557f8b2fa5990590d2644cb88e4c637c41343e1969",
+      "file": "system_1278__date_2013_04_05.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=6/system_1278__date_2013_04_06.csv",
+      "bytes": 17336,
+      "sha256": "03863c83d939c5b775963519d33ceb7f85a933b03b9324c54c164d78732e1d69",
+      "file": "system_1278__date_2013_04_06.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=7/system_1278__date_2013_04_07.csv",
+      "bytes": 17429,
+      "sha256": "4102bc22f331b6ca31309ca0dbde9116a543ca0961f610b31a22132d3ee5534b",
+      "file": "system_1278__date_2013_04_07.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=8/system_1278__date_2013_04_08.csv",
+      "bytes": 17072,
+      "sha256": "42e312efcec7bfa07b3a90e55c8b3aea9de02be8ce6e01dbf5d1e199697edd1e",
+      "file": "system_1278__date_2013_04_08.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=4/day=9/system_1278__date_2013_04_09.csv",
+      "bytes": 17261,
+      "sha256": "2e5c5c02bbcedcb02e1f5fadc7b8650116992a8c2a1d6cb44e7bb211376d2d96",
+      "file": "system_1278__date_2013_04_09.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=1/system_1278__date_2013_05_01.csv",
+      "bytes": 17556,
+      "sha256": "9e7bd272030e6d87c8ed7a87ab3419ccdcc98b69854911c88e780197878caf95",
+      "file": "system_1278__date_2013_05_01.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=10/system_1278__date_2013_05_10.csv",
+      "bytes": 17416,
+      "sha256": "f8645f15dca6ac2e7110e3cdf4834b57ed97fd17b450a71dbf7f54a43f82c1a1",
+      "file": "system_1278__date_2013_05_10.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=11/system_1278__date_2013_05_11.csv",
+      "bytes": 17605,
+      "sha256": "c4ec4a81440a95d6f92821893d46248b5d3c80f3102e7fe13b3198e2759723da",
+      "file": "system_1278__date_2013_05_11.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=12/system_1278__date_2013_05_12.csv",
+      "bytes": 17789,
+      "sha256": "921c724eb2cdff2168b06dbcb91a07d17e861c2e4024eab32766845226c39ce4",
+      "file": "system_1278__date_2013_05_12.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=13/system_1278__date_2013_05_13.csv",
+      "bytes": 17638,
+      "sha256": "bf7e760e16612cb78d9cc837bafde32545daf3a614fb46dc17bd997b528ef5e8",
+      "file": "system_1278__date_2013_05_13.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=14/system_1278__date_2013_05_14.csv",
+      "bytes": 17934,
+      "sha256": "5f9f53ec0a0c071e8a28683c8aec563a9ca8f3e3fe00700c6f1fda6fe66b3fcc",
+      "file": "system_1278__date_2013_05_14.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=15/system_1278__date_2013_05_15.csv",
+      "bytes": 17779,
+      "sha256": "6c5e9027a6965f4590857951e408de79ba48ae5903bb8b684a1e68ee220a6a07",
+      "file": "system_1278__date_2013_05_15.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=16/system_1278__date_2013_05_16.csv",
+      "bytes": 17900,
+      "sha256": "d1ee6deffbc6ec9f8fd08ae8fab49fa89dfc1ef0291b308eb8c6b9bb3b016eb2",
+      "file": "system_1278__date_2013_05_16.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=17/system_1278__date_2013_05_17.csv",
+      "bytes": 17675,
+      "sha256": "4102ae1ae172c9cb6914c57ccaf9aeaefd57bd1167d8f66d5ad6cc54273b43ff",
+      "file": "system_1278__date_2013_05_17.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=18/system_1278__date_2013_05_18.csv",
+      "bytes": 17565,
+      "sha256": "e4f271c6ac84f0c4572a377eedd15f6cbe17b9d88c7d1e14912b96211c22968b",
+      "file": "system_1278__date_2013_05_18.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=19/system_1278__date_2013_05_19.csv",
+      "bytes": 17541,
+      "sha256": "3f9f05fa3995b292750b561e58be740f1239265b5c1dfc27ced257df00868fd9",
+      "file": "system_1278__date_2013_05_19.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=2/system_1278__date_2013_05_02.csv",
+      "bytes": 17128,
+      "sha256": "d42cc44fd6d8a43d8502f5fc9a3915841ae77c121f8bea111deb4695f7e237e4",
+      "file": "system_1278__date_2013_05_02.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=20/system_1278__date_2013_05_20.csv",
+      "bytes": 17315,
+      "sha256": "9c8f25909592bb7d16b41adb9da813a54656755e7d646b5df3e937ab877c9b4a",
+      "file": "system_1278__date_2013_05_20.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=21/system_1278__date_2013_05_21.csv",
+      "bytes": 17443,
+      "sha256": "169a1bf34b9bc71980bac20da518598e42d072662cde5723b64c00a6784ea029",
+      "file": "system_1278__date_2013_05_21.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=22/system_1278__date_2013_05_22.csv",
+      "bytes": 17383,
+      "sha256": "5a6d56a60d6e0e59751c6be9a7abe98cc96e40ff75bcc5f7f450d0bb5eb16f22",
+      "file": "system_1278__date_2013_05_22.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=23/system_1278__date_2013_05_23.csv",
+      "bytes": 17815,
+      "sha256": "45947374df9e639cf269cd4cd6fd01701d4b0b282d5913ec7377ea826e72e815",
+      "file": "system_1278__date_2013_05_23.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=24/system_1278__date_2013_05_24.csv",
+      "bytes": 17503,
+      "sha256": "d6fc9e2daab71af6cc0624892661e720837c3cbe3772b7d6d01e417cf0864238",
+      "file": "system_1278__date_2013_05_24.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=25/system_1278__date_2013_05_25.csv",
+      "bytes": 17646,
+      "sha256": "4feb84e367acf4bb3d12bb066b6efd2e365cfb2a7c8f456232cb3d2a7569dad6",
+      "file": "system_1278__date_2013_05_25.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=26/system_1278__date_2013_05_26.csv",
+      "bytes": 17747,
+      "sha256": "dd23fb4d4694f9b3cbb21b4963cb35006586072c64cb54b080ece5a69f137c22",
+      "file": "system_1278__date_2013_05_26.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=27/system_1278__date_2013_05_27.csv",
+      "bytes": 17524,
+      "sha256": "577bcfbb2cc10bfe526715f484771848fb8e364e65bc8708839246b8318e9bdc",
+      "file": "system_1278__date_2013_05_27.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=28/system_1278__date_2013_05_28.csv",
+      "bytes": 17633,
+      "sha256": "91f1f5faf7eeee539f285c83f82dd8b89df09e007ac35fbc2a6648bda627589f",
+      "file": "system_1278__date_2013_05_28.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=29/system_1278__date_2013_05_29.csv",
+      "bytes": 17506,
+      "sha256": "42f817163d63a02ffadbbbc1fb110da88363362fd4ddf4df193ed9ec8af09cda",
+      "file": "system_1278__date_2013_05_29.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=3/system_1278__date_2013_05_03.csv",
+      "bytes": 17373,
+      "sha256": "8d95013a6dffb9d6d275f839b665ee67722d90888a866f7af6d251e12db6fd18",
+      "file": "system_1278__date_2013_05_03.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=30/system_1278__date_2013_05_30.csv",
+      "bytes": 17679,
+      "sha256": "9f73c8dee708a25fc04bc773b1ac3f843ef2d9d8e6e9bd27cb6b13fae35de312",
+      "file": "system_1278__date_2013_05_30.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=31/system_1278__date_2013_05_31.csv",
+      "bytes": 17685,
+      "sha256": "6f1eb40e0dec7107e813eeb82e98e1c8afe15f0c9dda3a33e7c3268174f45109",
+      "file": "system_1278__date_2013_05_31.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=4/system_1278__date_2013_05_04.csv",
+      "bytes": 17458,
+      "sha256": "2ba67563d67827bdfa28e09d551441b229b575a9447cd0cd2807754e1c66bc7d",
+      "file": "system_1278__date_2013_05_04.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=5/system_1278__date_2013_05_05.csv",
+      "bytes": 17209,
+      "sha256": "e1804304822177cd1ae546c86115bfdb7a4127c2d869caf9ae9599e2f93554d5",
+      "file": "system_1278__date_2013_05_05.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=6/system_1278__date_2013_05_06.csv",
+      "bytes": 17145,
+      "sha256": "35f1c98cecd6bf75a4befe39a339d845b7c8f87d5e4df4702a8e1b28ea00b11f",
+      "file": "system_1278__date_2013_05_06.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=7/system_1278__date_2013_05_07.csv",
+      "bytes": 17222,
+      "sha256": "2c8af6833c4af120154b2ba684c16b8ed65357e056e967aeae451e49169955ce",
+      "file": "system_1278__date_2013_05_07.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=8/system_1278__date_2013_05_08.csv",
+      "bytes": 17255,
+      "sha256": "49a52e0b7a84a48b09f4821955eef4585163daaf4fa6013068d2318d1708763e",
+      "file": "system_1278__date_2013_05_08.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=5/day=9/system_1278__date_2013_05_09.csv",
+      "bytes": 17231,
+      "sha256": "62f934fc5cd03d9bb7e602d895ce62b1e54ff8400ef34d5948cb1b92e08bfea1",
+      "file": "system_1278__date_2013_05_09.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=1/system_1278__date_2013_06_01.csv",
+      "bytes": 17929,
+      "sha256": "4e10039df1f01eac48aae9318b2daf0cc6ca3354224ddedeb8c41e8eb277516e",
+      "file": "system_1278__date_2013_06_01.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=10/system_1278__date_2013_06_10.csv",
+      "bytes": 17950,
+      "sha256": "b9736e9041175703f29ab8e48aa7571689a8d40aa6f0f7d31e45c08ebfb65905",
+      "file": "system_1278__date_2013_06_10.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=11/system_1278__date_2013_06_11.csv",
+      "bytes": 17671,
+      "sha256": "4435b81b5249320c6a41d0ea59619c77318966102fd2377058c5c681503be03d",
+      "file": "system_1278__date_2013_06_11.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=12/system_1278__date_2013_06_12.csv",
+      "bytes": 17943,
+      "sha256": "409a9e966ae8730a12c82a049f96f9085f425d986f8d1d3af98f8797cd8052e3",
+      "file": "system_1278__date_2013_06_12.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=13/system_1278__date_2013_06_13.csv",
+      "bytes": 17933,
+      "sha256": "0df4725cc590b048ea6a2a2a7cd26120e0b241210e6e3233b06cfd9e50cdc8f6",
+      "file": "system_1278__date_2013_06_13.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=14/system_1278__date_2013_06_14.csv",
+      "bytes": 17874,
+      "sha256": "628486991d38ff281c84d49e8257ee7b6a5f44dea5250293f2cb6d03aea3c897",
+      "file": "system_1278__date_2013_06_14.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=15/system_1278__date_2013_06_15.csv",
+      "bytes": 17931,
+      "sha256": "29f12459a16719866b2920a0806c6d3d3aedd8e12056982b4e1f1365f5c92423",
+      "file": "system_1278__date_2013_06_15.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=16/system_1278__date_2013_06_16.csv",
+      "bytes": 17920,
+      "sha256": "ebe8d980170dcc71bec2bb871a1c568b22a5edf66aca9f15f14eeb08f14b46ee",
+      "file": "system_1278__date_2013_06_16.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=17/system_1278__date_2013_06_17.csv",
+      "bytes": 17703,
+      "sha256": "5001fc7440edeaa58e82907b8afde36b81674a75c8814844651fa2cd8ab125eb",
+      "file": "system_1278__date_2013_06_17.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=18/system_1278__date_2013_06_18.csv",
+      "bytes": 18172,
+      "sha256": "f4b70e6357f29006910af1cd5e636b793ac77b1ca95502f5d582c2d36b067831",
+      "file": "system_1278__date_2013_06_18.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=19/system_1278__date_2013_06_19.csv",
+      "bytes": 17851,
+      "sha256": "085e2615eb1ffe92d76ee2f2753cc68e57fec04882f320648c65f26abc9d073f",
+      "file": "system_1278__date_2013_06_19.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=2/system_1278__date_2013_06_02.csv",
+      "bytes": 17822,
+      "sha256": "f3321f740c6aad3195cb68e6743d9e671d7de3b99d6325bec54d15a50ae02df2",
+      "file": "system_1278__date_2013_06_02.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=20/system_1278__date_2013_06_20.csv",
+      "bytes": 17854,
+      "sha256": "130669ca1b39da9c6b4183c5997ebb64b28f3a0e11abd59545a2c6f7f1a4122d",
+      "file": "system_1278__date_2013_06_20.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=21/system_1278__date_2013_06_21.csv",
+      "bytes": 17713,
+      "sha256": "d16105784761c1c45d4081714dbeda5c2816750c87a15718d4628ed0e3fa8c5f",
+      "file": "system_1278__date_2013_06_21.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=22/system_1278__date_2013_06_22.csv",
+      "bytes": 17739,
+      "sha256": "f253e3756f1e0c90b75dcf016bd35c20b19a4e169d98f1e7978183b98b3a044f",
+      "file": "system_1278__date_2013_06_22.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=23/system_1278__date_2013_06_23.csv",
+      "bytes": 17799,
+      "sha256": "71258b8e1e2c2326b40d02805c5bc27ea98534be7a117fb6f90c530e23c5806f",
+      "file": "system_1278__date_2013_06_23.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=24/system_1278__date_2013_06_24.csv",
+      "bytes": 17914,
+      "sha256": "cd363ac698f7bef1732f66fade83c90c85e3c1c9c3a48c3713df28029c54fe83",
+      "file": "system_1278__date_2013_06_24.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=25/system_1278__date_2013_06_25.csv",
+      "bytes": 17797,
+      "sha256": "81ed26011f2c9bc08129097f792cc0537ab2f4a60c959ee1c30916fe93fa21ec",
+      "file": "system_1278__date_2013_06_25.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=26/system_1278__date_2013_06_26.csv",
+      "bytes": 17982,
+      "sha256": "9c51635cea5913cda8af782983fa9bda325ba8a31bc0a62a021000f9d3b8aeeb",
+      "file": "system_1278__date_2013_06_26.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=27/system_1278__date_2013_06_27.csv",
+      "bytes": 18095,
+      "sha256": "8cbd489752b0dc068b2af8ad0bb1d018de3c745e70e15ec2c9b556fb09802305",
+      "file": "system_1278__date_2013_06_27.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=28/system_1278__date_2013_06_28.csv",
+      "bytes": 18146,
+      "sha256": "0731e917a4f14ac8a4b247345f97719a44bba53ce7cd55e2f61636bb80dcc173",
+      "file": "system_1278__date_2013_06_28.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=29/system_1278__date_2013_06_29.csv",
+      "bytes": 17970,
+      "sha256": "cf9be6989abb752a469d623ba999e632c0c3245befc73dc61b7574dc114417b8",
+      "file": "system_1278__date_2013_06_29.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=3/system_1278__date_2013_06_03.csv",
+      "bytes": 17767,
+      "sha256": "78aaa9595757b6976c7dc91641be612f38090552fed19ae263b975231f77a0ac",
+      "file": "system_1278__date_2013_06_03.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=30/system_1278__date_2013_06_30.csv",
+      "bytes": 17926,
+      "sha256": "6bd47d5af1945c07f00cf6d659c1ec6c1f152d7f80e26a79d389a5d319382870",
+      "file": "system_1278__date_2013_06_30.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=4/system_1278__date_2013_06_04.csv",
+      "bytes": 17814,
+      "sha256": "957282a30350521be67552c5c89a051773a6f57b0f3b9b0f69c9280c5fe09625",
+      "file": "system_1278__date_2013_06_04.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=5/system_1278__date_2013_06_05.csv",
+      "bytes": 17799,
+      "sha256": "392bda4ba55f0a756797dcae0ebab566316d84a261a6aa6b60b11ab1db22de32",
+      "file": "system_1278__date_2013_06_05.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=6/system_1278__date_2013_06_06.csv",
+      "bytes": 17941,
+      "sha256": "0ba19e076047ad54091a8b7fbc2dc374196e921dbec41be9f3814a85a9d8f309",
+      "file": "system_1278__date_2013_06_06.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=7/system_1278__date_2013_06_07.csv",
+      "bytes": 18086,
+      "sha256": "02c24024fb83ac7cfe6205bed9f73bcadab8cd2a4d082ed62b54ded7be05bf0e",
+      "file": "system_1278__date_2013_06_07.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=8/system_1278__date_2013_06_08.csv",
+      "bytes": 17770,
+      "sha256": "ebecd02dfe33ee4bb3af3aecd72c3845bc80a1fa1f63281079013ceea051e174",
+      "file": "system_1278__date_2013_06_08.csv"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=1278/year=2013/month=6/day=9/system_1278__date_2013_06_09.csv",
+      "bytes": 17757,
+      "sha256": "4b1d566f7602fb625d95ae00d4541866bc5e43020d906e5ef0d8796e2940db3e",
+      "file": "system_1278__date_2013_06_09.csv"
+    }
+  ],
+  "other_files": [
+    {
+      "key": "pvdaq/csv/pvdata/system_id=14500/year=2014/14500_ac_20140101_20141231_corrected.csv",
+      "bytes": 2010387,
+      "sha256": "cbf9d37f78a0fdb5dcda2f426f7f68c59a7714706f8ab262bda4832d15bcb939",
+      "admitted": true
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=14502/year=2014/14502_ac_20140101_20141231_corrected.csv",
+      "bytes": 3384013,
+      "sha256": "dc55ef45bfbf67a1e98fd2a30695cb7766f743953b26c91446cfc4a0a57bef59",
+      "admitted": true
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=14513/year=2014/14513_ac_20140101_20141231_corrected.csv",
+      "bytes": 13247224,
+      "sha256": "8374c1de69c9750b58288efcc3c69102a4e4fa8faa875ce77ba2efc5b5c0ec7e",
+      "admitted": false
+    },
+    {
+      "key": "pvdaq/csv/pvdata/system_id=14545/year=2014/14545_ac_20140101_20141231_corrected.csv",
+      "bytes": 14113283,
+      "sha256": "a3023b230b866388013fb6c29370b50f818a2e2ab5bec2c5652852b485d1904c",
+      "admitted": false
+    },
+    {
+      "key": "pvdaq/csv/system_metadata/1278_system_metadata.json",
+      "bytes": 1807,
+      "sha256": "300eb30c95c11bde634d863df42ec96e6ee48b62dec5ffbb7d35cfca1bac9b64"
+    },
+    {
+      "key": "pvdaq/csv/system_metadata/14500_system_metadata.json",
+      "bytes": 12016,
+      "sha256": "be77c4d694aeb6e2517b52867b3e284639ecd0564ff24d6d5b312006e2dd8736"
+    },
+    {
+      "key": "pvdaq/csv/system_metadata/14502_system_metadata.json",
+      "bytes": 15789,
+      "sha256": "f5d4f35ee3d00168f9480556fbd2bd3de4519f24846b321916750890779ffe30"
+    },
+    {
+      "key": "pvdaq/csv/pvdata/change_log_csv_pvdata_20250728.pdf",
+      "bytes": 75208,
+      "sha256": "600cb636e5add3e29daeb9f059f525341e74d5b15eb077ef3c9958ed15d4562c"
+    }
+  ]
+}
