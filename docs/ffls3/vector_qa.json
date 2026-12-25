@@ -1,0 +1,6 @@
+{
+  "exact_Fraction_sample_endpoint_checks": 1500,
+  "joint_marginal_nesting": 8511,
+  "branch_LP_fit_checks": 2160,
+  "ledger_rows": 75600
+}
