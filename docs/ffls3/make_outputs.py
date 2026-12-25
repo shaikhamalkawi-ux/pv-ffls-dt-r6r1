@@ -17,25 +17,26 @@ pairs=list(S.pair.unique()); modes=[(p,m) for p in pairs for m in sorted(S[S.pai
 tabs=[]
 for p,m in modes:
  d=row(p,m,'joint');ds=row(p,m,'state');q=row(p,m,'quantile');cal=row(p,m,'state_cal90')
- tabs.append(f"{p} ({m}): joint {int(d.issued)} issued/{int(d.wrong)} wrong/{int(d.covered)} covered; state {int(ds.issued)}/{int(ds.wrong)}/{int(ds.covered)}; empirical quantile {int(q.issued)}/{int(q.wrong)}/{int(q.covered)}; expanded state {int(cal.issued)}/{int(cal.wrong)}/{int(cal.covered)}; eligible {int(d.eligible)}.")
-rj=row(cg,'local','joint');rs=row(cg,'local','state');rc=row(cg,'local','state_cal90')
-x=f"The new Canopy/Ground test contains {int(rj.eligible)} eligible days; state conditioning issues {int(rs.issued)} decisions with {int(rs.wrong)} disagreements and covers {int(rs.covered)} observed ratios, versus {int(rj.issued)}, {int(rj.wrong)}, and {int(rj.covered)} for the unconditioned joint model. "
+ load=row(p,m,'load');tabs.append(f"{p} ({m}): load-only {int(load.issued)} issued/{int(load.wrong)} wrong/{int(load.covered)} covered; joint {int(d.issued)} issued/{int(d.wrong)} wrong/{int(d.covered)} covered; state {int(ds.issued)}/{int(ds.wrong)}/{int(ds.covered)}; empirical quantile {int(q.issued)}/{int(q.wrong)}/{int(q.covered)}; expanded state {int(cal.issued)}/{int(cal.wrong)}/{int(cal.covered)}; eligible {int(d.eligible)}.")
+rj=row(cg,'local','joint');rs=row(cg,'local','state');rc=row(cg,'local','state_cal90');rl=row(cg,'local','load')
+x=f"The new Canopy/Ground test contains {int(rj.eligible)} eligible days; load-only conditioning issues {int(rl.issued)} decisions with {int(rl.wrong)} disagreements and covers {int(rl.covered)} ratios, versus {int(rj.issued)}, {int(rj.wrong)}, and {int(rj.covered)} for the unconditioned joint model. Joint load--temperature conditioning is less reliable ({int(rs.wrong)}/{int(rs.issued)} wrong). "
 if len(pairs)>1:x+=f"Two additional equipment-pair tests evaluate transfer and local refitting."
 (P/'abstract_results.tex').write_text(x+'\n')
 main=[r'\subsection{Reference replay and daily decisions}',r'The historical R02 test was reproduced using the original gate, full-2015 training and scenario $h=0.01$: 9/12 monthly joint decisions correct, 0 monthly marginal decisions; 85/323 daily coverage and 60/223 wrong daily decisions. This is not a matched comparison with R03 because eligibility and chronological fit/calibration differ. The new head-to-head comparisons are Table~\ref{tab:daily}, and the complete sensitivity and monthly results are in the supplement.',
- r'\begin{table}[htbp]\centering\small\caption{2016 daily test: issued/wrong/covered, all with the same eligibility in each pair/mode. A dash is not used for zero issued: zero wrong with zero issuance is not success.}\label{tab:daily}',r'\begin{tabular}{llrrrr}\toprule Pair & Mode & Eligible & Joint & State & State+cal.\\\midrule']
+ r'\begin{table}[htbp]\centering\scriptsize\setlength{\tabcolsep}{4pt}\caption{2016 daily test: issued/wrong/covered, all with the same eligibility in each pair/mode. A dash is not used for zero issued: zero wrong with zero issuance is not success.}\label{tab:daily}',r'\begin{tabular}{llrrrrr}\toprule Pair & Mode & Eligible & Joint & Load & Load+temp. & State+cal.\\\midrule']
 for p,m in modes:
- a=row(p,m,'joint');b=row(p,m,'state');c=row(p,m,'state_cal90');main.append(f'{p} & {m} & {int(a.eligible)} & {fmt(a)} & {fmt(b)} & {fmt(c)}\\\\')
+ a=row(p,m,'joint');b=row(p,m,'state');c=row(p,m,'state_cal90');l=row(p,m,'load');main.append(f'{p} & {m} & {int(a.eligible)} & {fmt(a)} & {fmt(l)} & {fmt(b)} & {fmt(c)}\\\\')
 main.extend([r'\bottomrule\end{tabular}\end{table}',r'\subsection{Matched issuance and uncertainty}'])
 matched=[]
 for p,m in modes:
- v=M[(M.pair==p)&(M['mode']==m)&(M.method=='state')&M.delta_vs_joint.notna()]
- if v.empty:matched.append(f'{p} ({m}): no prespecified nonzero matched tier was supported by both joint and state methods.')
- else:
-  v=v.sort_values('k').iloc[-1]; rr=M[(M.pair==p)&(M['mode']==m)&(M.method=='joint')&(M.k==v.k)].iloc[0]
-  matched.append(f'{p} ({m}), at {int(v.k)}/{int(v.n)} issued days: state {int(v.wrong)} vs joint {int(rr.wrong)} wrong (risk difference {100*v.delta_vs_joint:+.1f} percentage points; 7-day block interval [{100*v.delta_lo:+.1f},{100*v.delta_hi:+.1f}]).')
+ for method in ('load','state'):
+  v=M[(M.pair==p)&(M['mode']==m)&(M.method==method)&M.delta_vs_joint.notna()]
+  if v.empty:matched.append(f'{p} ({m}), {names[method]}: no prespecified nonzero matched tier supported by both this method and joint.')
+  else:
+   v=v.sort_values('k').iloc[-1]; rr=M[(M.pair==p)&(M['mode']==m)&(M.method=='joint')&(M.k==v.k)].iloc[0]
+   matched.append(f'{p} ({m}), {names[method]}, at {int(v.k)}/{int(v.n)} issued days: {int(v.wrong)} vs joint {int(rr.wrong)} wrong (risk difference {100*v.delta_vs_joint:+.1f} percentage points; 7-day block interval [{100*v.delta_lo:+.1f},{100*v.delta_hi:+.1f}]).')
 main+= [tex(t)+r'\par' for t in matched]
-main += [r'\begin{figure}[htbp]\centering\includegraphics[width=\textwidth]{risk_coverage.pdf}\caption{Threshold decision error versus issuance for four principal methods on the local and frozen 2016 tests. Points vary only the added margin; uncertainty bars correspond to 7-day calendar-block resampling. No-point methods have no issued decisions.}\label{fig:trade}\end{figure}',r'\subsection{Coverage, transfer and ablations}',]
+main += [r'\begin{figure}[htbp]\centering\includegraphics[width=\textwidth]{risk_coverage.pdf}\caption{Threshold decision error versus issuance for principal methods on the local and frozen 2016 tests. Points vary only the added margin; uncertainty bars correspond to 7-day calendar-block resampling. No-point methods have no issued decisions.}\label{fig:trade}\end{figure}',r'\subsection{Coverage, transfer and ablations}',]
 main += [tex(t)+r'\par' for t in tabs]
 main += [r'The state and calibrated state methods are worthwhile only where the joint improvement persists at comparable issuance, not merely where their intervals widen or they abstain. Transfer rows and their local-refit counterparts describe different hypotheses; no outcomes from 2016 entered calibration. See the supplement for the full load-only/temperature-only ablations, monthly aggregation, denominator and gap sensitivity, and normalized array-ratio query.']
 (P/'results_main.tex').write_text('\n'.join(main)+'\n')
@@ -46,7 +47,7 @@ for p,m in modes:
  for meth in order:
   a=row(p,m,meth);b=row(p,m,meth,'monthly');supp.append(names[meth]+' & '+' & '.join(str(int(v[k])) for v in [a,b] for k in ['eligible','issued','wrong','covered'])+r'\\')
  supp += [r'\bottomrule\end{tabular}\end{center}',r'N=eligible, I=issued, W=wrong among issued, C=observed inside bounds. The array-ratio row uses threshold 1, not 0.90.']
- supp += [r'\begin{center}\small\begin{tabular}{lrrrrrrr}\toprule Gate & N & Joint I/W/C & State I/W/C & Quantile I/W/C\\\midrule']
+ supp += [r'\begin{center}\small\begin{tabular}{lrrrr}\toprule Gate & N & Joint I/W/C & State I/W/C & Quantile I/W/C\\\midrule']
  for gate in ['main','gap30','gap120','den025','den050']:
   a=row(p,m,'joint',gate=gate);b=row(p,m,'state',gate=gate);c=row(p,m,'quantile',gate=gate);supp.append(f'{gate} & {int(a.eligible)} & {fmt(a)} & {fmt(b)} & {fmt(c)}'+r'\\')
  supp += [r'\bottomrule\end{tabular}\end{center}']
@@ -58,8 +59,8 @@ for p,m in modes:
   supp.append(f'{names[meth]} & {100*a.issue:.1f} & {risk} & {ci}'+r'\\')
  supp += [r'\bottomrule\end{tabular}\end{center}']
 (P/'results_supplement.tex').write_text('\n'.join(supp)+'\n')
-plt.rcParams.update({'font.size':8});fig,axes=plt.subplots(math.ceil(len(modes)/2),2,figsize=(7.2,2.55*math.ceil(len(modes)/2)),squeeze=False)
-colors={'marginal':'#858585','joint':'#2474a5','state':'#d45b21','quantile':'#248674','state_cal90':'#8d58b3'}
+plt.rcParams.update({'font.size':8,'pdf.fonttype':42});fig,axes=plt.subplots(math.ceil(len(modes)/2),2,figsize=(7.2,2.55*math.ceil(len(modes)/2)),squeeze=False)
+colors={'marginal':'#858585','joint':'#2474a5','load':'#088f51','state':'#d45b21','quantile':'#248674','state_cal90':'#8d58b3'}
 for ax,(p,m) in zip(axes.ravel(),modes):
  for meth,col in colors.items():
   a=C[(C.pair==p)&(C['mode']==m)&(C.method==meth)&C.risk.notna()]
