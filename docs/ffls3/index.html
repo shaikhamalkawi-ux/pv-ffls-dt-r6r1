@@ -1,7 +1,20 @@
 <!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>When Can a PV Digital Twin Certify a Ratio?</title>
 <style>body{background:#f3f6f5;color:#16334a;font:17px/1.55 system-ui;margin:5% auto;padding:0 5%;max-width:830px}section{padding:24px;background:white;border-radius:16px;margin:18px 0}b,a{color:#006a61}h1{line-height:1.1;font-size:clamp(32px,6vw,58px);margin:14px 0}input{width:100%;accent-color:#00796d}select{padding:10px;max-width:100%;font-size:16px}i{display:block;height:17px;border-radius:3px;margin:8px 0 22px;background:#008577}small{display:block}strong{font-size:22px}</style>
-<b>PHOTOVOLTAICS　 /　 FFLS3　 •　 R02</b><h1>When Can a PV Digital Twin Certify a Ratio?</h1>
-<p>Compare a shared solution with independently combined coefficient limits. Both bars use the same scale.</p>
+<b>PHOTOVOLTAICS　 /　 FFLS3　 •　 R03</b><h1>When Can a PV Digital Twin Certify a Ratio?</h1>
+<p>R03 adds a recorded 2016 transfer audit. The original R02 calculators are retained below.</p>
+<section id="r03" style="border-top:5px solid #00796d">
+<h2>R03 · 2016 recorded decision explorer</h2>
+<p>Inspect genuine held-out records and their frozen 2015 calibration polygons. No forecast or coverage guarantee is implied. Local refit and frozen-equipment transfer are separate tests.</p>
+<p><label>Equipment pair and fit <select id="r03pair"></select></label></p>
+<p><label>Recorded day <select id="r03day"></select></label></p>
+<p><label>Method <select id="r03method"><option value="joint">Joint</option><option value="marginal">Marginal</option><option value="load">Load only</option><option value="temp">Temperature only</option><option value="state" selected>Load &amp; temperature</option><option value="quantile">OLS empirical quantile</option><option value="state_cal90">State + empirical calibration</option></select></label></p>
+<p><label>Threshold <input id="r03threshold" type="number" min="0" max="1.2" step=".005" value=".90" style="width:100px"></label></p>
+<p id="r03result" aria-live="polite">Loading measured records…</p><small id="r03status"></small><p id="r03counts"></p>
+<p><label>Calibration polygon <select id="r03poly"></select></label></p><canvas id="r03canvas" width="640" height="300" style="max-width:100%;height:auto" aria-label="Feasible coefficient polygons"></canvas><small>Green: u≥s sign branch. Orange: u≤s branch. Each polygon belongs to the selected fit, not to the test-day truth.</small>
+</section>
+<script src="r03_app.js"></script>
+
+<h2>R02 historical calculators</h2>
 <section><label>Calibration <select id=caseSel><option>PVDAQ 2107 · meter ratio</option></select></label>
 <p><label>First share <b id=share></b><input id=z type=range min=0 max=1 step=.000001 value=.45></label>
 <label>Fuzzy cut α <b id=level></b><input id=alpha type=range min=0 max=1 step=.01 value=0></label>
@@ -22,7 +35,7 @@ function band(v){let L=[];for(let p of P)for(let q of Q)for(let b of B)for(let c
 let U=band(1),S=band(0),J=band(x),H=U.map((v,i)=>x*v+(1-x)*S[i]),w=H[1]-H[0],fmt=v=>v.toFixed(6)
 res.innerHTML='<strong>'+(Math.min(U[0],S[0])<=0?'Sign warning':'Positive factors')+' · threshold '+t+'</strong><p>'+[J,H].map(([l,h],i)=>(i?'Independent limits':'Joint solution')+'　'+fmt(l)+' – '+fmt(h)+' <b>'+(l>t?'Above':h<t?'Below':'Unresolved')+'</b><i style="background:'+(i?'#c78138':'#008577')+';width:'+(w>1e-12?100*(h-l)/w:0)+'%"></i>').join('')+'<small>Bar length shows interval width. Factor 1 ∈ ['+U.map(fmt)+'] · Factor 2 ∈ ['+S.map(fmt)+']</small>'}
 caseSel.onchange=()=>{z.value=caseSel.selectedIndex?.71669:.45;draw()};z.oninput=alpha.oninput=draw;draw()
-</script></html>
+</script>
 <section><h2>NIST · common-factor compatibility</h2><p>Ten qualified 2015 monthly rows; compare the 2016 observations on shared operating support. The model assumes both factors lie in [0,1].</p><label>Response half-width <select id="nh"><option>.001</option><option>.0025</option><option>.005</option><option selected>.01</option><option>.02</option></select></label><p><label>2016 query month <select id="nm"></select></label></p><label>Query share <b id="nzv"></b><input id="nz" type="range" min="0" max="1" step=".000001"></label><label>Ratio threshold <input id="nt" type="number" min="0" max="1" step=".001" value=".90"></label><div id="nr" aria-live="polite"></div><small>Share radius = 0.0025. This is an existential joint model, not a forecast or a certified metrology bound. Approximate browser arithmetic; use rational Python audit for exact comparisons. Data support requires both measured AC powers ≥5 kW, matching time labels, and other stated gates.</small><p><a href="https://doi.org/10.18434/M3S67G">NIST original data</a> · <a href="https://github.com/shaikhamalkawi-ux/pv-ffls-dt-r6r1/tree/main/docs/ffls3">Reproducibility files</a></p></section><script>/* Common compatible-set calculator: original code, CC0. Input rows are derived public NIST data. */
 function constraintsN(rows,r,h,sgn){let a=[[-1,0,0],[0,-1,0],[1,0,1],[0,1,1],[-sgn,sgn,0]];for(let [p,b] of rows){let l=Math.max(0,p-r),v=Math.min(1,p+r),[lo,hi]=sgn===1?[l,v]:[v,l];a.push([lo,1-lo,b+h],[-hi,hi-1,-(b-h)])}return a}
 function cutN(poly,[a,b,c]){let out=[];if(!poly.length)return out;const f=([u,s])=>a*u+b*s-c;for(let i=0;i<poly.length;i++){let x=poly[i],y=poly[(i+1)%poly.length],X=f(x),Y=f(y);if(X<=0)out.push(x);if(X<0&&Y>0||Y<0&&X>0){let t=X/(X-Y);out.push(x.map((v,k)=>v+t*(y[k]-v)))}}return out}
@@ -36,3 +49,4 @@ let TR=NIST.filter(x=>x[0].startsWith('2015')),TE=NIST.filter(x=>x[0].startsWith
 for(let row of TE)nm.add(new Option(row[0]));
 function drawN(){let z=+nz.value,h=+nh.value,t=+nt.value,obs=TE[nm.selectedIndex];nzv.textContent=z.toFixed(6);let d=resultN(TR.map(x=>x.slice(1,3)),.0025,h,z);if(!d){nr.textContent='No common compatible solution: abstain.';return}let f=x=>x.toFixed(6),state=x=>x[0]>t?'Above':x[1]<t?'Below':'Unresolved';let same=Math.abs(z-obs[1])<1e-6;nr.innerHTML='<strong>Compatible model · '+h+'</strong><p>'+[d.J,d.H].map((x,i)=>(i?'Marginal envelope':'Joint envelope')+' '+x.map(f).join(' – ')+' <b>'+state(x)+'</b>').join('<br>')+'</p><small>Canopy factor '+d.U.map(f).join(' – ')+' · Ground factor '+d.S.map(f).join(' – ')+'</small>'+(same?'<p>Recorded aggregate: '+f(obs[2])+' · component ratios: '+f(obs[3])+' / '+f(obs[4])+' · '+(obs[2]>=d.J[0]&&obs[2]<=d.J[1]?'Inside':'Outside')+' joint envelope</p>':'<p>Hypothetical query (not the selected recorded share)</p>')}
 function setN(){nz.value=TE[nm.selectedIndex][1];drawN()}nm.onchange=setN;nh.onchange=nz.oninput=nt.oninput=drawN;setN();</script>
+</html>
