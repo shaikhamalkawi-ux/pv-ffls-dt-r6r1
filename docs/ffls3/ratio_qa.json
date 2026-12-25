@@ -1,0 +1,5 @@
+{
+  "fractional_oracle_cases": 100,
+  "boundary_tests": 3,
+  "seed": 13103
+}
