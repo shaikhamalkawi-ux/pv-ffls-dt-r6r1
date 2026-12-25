@@ -1,0 +1,9 @@
+{
+  "decision_records": 75600,
+  "unique_keys": 75600,
+  "eligible_result_rows": 68088,
+  "independent_summary_rows": 400,
+  "daily_eligibility_comparisons": 9150,
+  "state_total_reconciled_days": 9086,
+  "all_pass": true
+}
