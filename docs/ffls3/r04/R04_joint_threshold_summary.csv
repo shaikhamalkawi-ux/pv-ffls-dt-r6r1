@@ -1,0 +1,11 @@
+kind,threshold,n,actual_above,actual_below,issued,wrong,covered,always_above_wrong,cohort
+exploratory_dev_cal_median,0.983277583613014,300,225,75,300,225,0,75,Weather
+exploratory_dev_cal_p10,0.9786559626947974,300,288,12,300,288,0,12,Weather
+frozen,0.85,300,300,0,300,0,0,0,Weather
+frozen,0.9,300,300,0,300,0,0,0,Weather
+frozen,0.95,300,300,0,300,0,0,0,Weather
+exploratory_dev_cal_median,0.9840447849939816,585,454,131,585,454,0,131,DC-only
+exploratory_dev_cal_p10,0.9793526709620728,585,567,18,585,567,0,18,DC-only
+frozen,0.85,585,585,0,585,0,0,0,DC-only
+frozen,0.9,585,585,0,585,0,0,0,DC-only
+frozen,0.95,585,585,0,585,0,0,0,DC-only
