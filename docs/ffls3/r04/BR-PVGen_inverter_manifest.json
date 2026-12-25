@@ -1,0 +1,31 @@
+{
+  "source": "https://zenodo.org/records/23739670",
+  "doi": "10.5281/zenodo.23739670",
+  "source_filename": "BR-PVGen_inverter.zip",
+  "size": 294085407,
+  "md5": "fbdb7cdb328a3e6ffb470f95bc56bcf4",
+  "sha256": "58ec09c4da8e8d61659bda5dd9db5fe27ebaea7bc547117464e910b7aaf902c6",
+  "method": "Exact byte split, concatenate parts in listed order. The 100 MiB connector limit prevents single-file upload. No recompression and no modification.",
+  "reassembly": "cat BR-PVGen_inverter.zip.part01 BR-PVGen_inverter.zip.part02 BR-PVGen_inverter.zip.part03 > BR-PVGen_inverter.zip",
+  "source_zip_crc_test": "PASS",
+  "parts": [
+    {
+      "name": "BR-PVGen_inverter.zip.part01",
+      "size": 100000000,
+      "sha256": "f30ccc00bd564e44ada5883732cc56a1a2651b9d39e50501a299c14d01b63adf",
+      "md5": "983b44764e181de7667de3b5f9cadd88"
+    },
+    {
+      "name": "BR-PVGen_inverter.zip.part02",
+      "size": 100000000,
+      "sha256": "f3c4d51f72059c517768c5925e56630928e54d79ab1df4faa615de77d3a182f5",
+      "md5": "85cc6db09b0f1bc725d0a36aeb4629be"
+    },
+    {
+      "name": "BR-PVGen_inverter.zip.part03",
+      "size": 94085407,
+      "sha256": "ccb94f27e7a93e36c36cbd674a4572ad339a93030431b689601645cb2ef8efe0",
+      "md5": "58eca2b10e1bd6784fd8dd7444692e2a"
+    }
+  ]
+}
