@@ -1,0 +1,135 @@
+{
+  "sources": {
+    "canopy2015": {
+      "file": "canopy15.zip",
+      "bytes": 65593584,
+      "sha256": "67d707b38f701debf3bec20d6d47bf214a07f77a2ba836181aa41747c57bff79",
+      "rows": 525600
+    },
+    "ground2015": {
+      "file": "ground15.zip",
+      "bytes": 56758477,
+      "sha256": "b8d2ed17f796987dd5e7f3d67681263e017b7371fa8564b90890dd11eb6e5102",
+      "rows": 525588
+    },
+    "roof2015": {
+      "file": "roof15.zip",
+      "bytes": 84866642,
+      "sha256": "6de601a5614283c1cc8af2d21f55a195fe60a83d1e165497611fdbe98da9e671",
+      "rows": 523450
+    },
+    "canopy2016": {
+      "file": "canopy16.zip",
+      "bytes": 67521467,
+      "sha256": "c6042e9da4864a29b6506e138e13d72b959445b22e5f3db91ab0ec0dd54231c4",
+      "rows": 527040
+    },
+    "ground2016": {
+      "file": "ground16.zip",
+      "bytes": 61320076,
+      "sha256": "f12498294ad3bec41150a9263ac28344563bc24896d907a8b05576d18ae1abf8",
+      "rows": 527040
+    },
+    "roof2016": {
+      "file": "roof16.zip",
+      "bytes": 84825966,
+      "sha256": "fb0aa0d3edcf2102a697a1e642903dc5d61816f7c5fcbf4dda55452d9981355f",
+      "rows": 521270
+    }
+  },
+  "counts": [
+    {
+      "pair": "canopy-ground",
+      "year": 2015,
+      "a_rows": 525600,
+      "b_rows": 525588,
+      "common": 525588,
+      "finite": 455654,
+      "operating": 150171,
+      "ac_gt_dc1": 1820,
+      "ac_gt_dc2": 313
+    },
+    {
+      "pair": "roof-ground",
+      "year": 2015,
+      "a_rows": 523450,
+      "b_rows": 525588,
+      "common": 523438,
+      "finite": 452037,
+      "operating": 144025,
+      "ac_gt_dc1": 0,
+      "ac_gt_dc2": 227
+    },
+    {
+      "pair": "canopy-roof",
+      "year": 2015,
+      "a_rows": 525600,
+      "b_rows": 523450,
+      "common": 523450,
+      "finite": 521116,
+      "operating": 211501,
+      "ac_gt_dc1": 2104,
+      "ac_gt_dc2": 2
+    },
+    {
+      "pair": "canopy-ground",
+      "year": 2016,
+      "a_rows": 527040,
+      "b_rows": 527040,
+      "common": 527040,
+      "finite": 473819,
+      "operating": 191889,
+      "ac_gt_dc1": 2288,
+      "ac_gt_dc2": 269
+    },
+    {
+      "pair": "roof-ground",
+      "year": 2016,
+      "a_rows": 521270,
+      "b_rows": 527040,
+      "common": 521270,
+      "finite": 468432,
+      "operating": 182928,
+      "ac_gt_dc1": 0,
+      "ac_gt_dc2": 208
+    },
+    {
+      "pair": "canopy-roof",
+      "year": 2016,
+      "a_rows": 527040,
+      "b_rows": 521270,
+      "common": 521270,
+      "finite": 518110,
+      "operating": 213744,
+      "ac_gt_dc1": 2205,
+      "ac_gt_dc2": 0
+    }
+  ],
+  "gate": [
+    [
+      "main",
+      60,
+      0.1
+    ],
+    [
+      "gap30",
+      30,
+      0.1
+    ],
+    [
+      "gap120",
+      120,
+      0.1
+    ],
+    [
+      "den025",
+      60,
+      0.25
+    ],
+    [
+      "den050",
+      60,
+      0.5
+    ]
+  ]
+}
