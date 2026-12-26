@@ -1,0 +1,9 @@
+{
+  "observed_subset_oracle_checks": 4446,
+  "max_csv_endpoint_error": 2.220446049250313e-16,
+  "observed_lp_boxes": 81,
+  "max_actual_lp_discrepancy": 3.7643499428696714e-16,
+  "score_rows": 21960,
+  "max_score_error": 2.1316282072803006e-14,
+  "all_strict_temporal": true
+}

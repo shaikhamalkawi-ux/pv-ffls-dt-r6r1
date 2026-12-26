@@ -1,0 +1,182 @@
+[
+  {
+    "path": "Inverters/inverter_Aveiro_059.csv",
+    "sha": "e5a48a77a25490a0bcf3ce210f44a489d52366ac",
+    "reported_bytes": 2908182,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Aveiro_060.csv",
+    "sha": "853abde17d6aa4465f15189cc0ebf58693314466",
+    "reported_bytes": 2957407,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 1,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Braga_038.csv",
+    "sha": "4c52dae9b267daf4473427b60c80375c9a8cd395",
+    "reported_bytes": 2970270,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Braga_039.csv",
+    "sha": "e417c028fdd9da3413419233a0317da46d837935",
+    "reported_bytes": 2975424,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Castelo_Branco_213.csv",
+    "sha": "2b5120c114bdfce49ad16d92474037554435b79c",
+    "reported_bytes": 2901374,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Castelo_Branco_998.csv",
+    "sha": "6db3a1cf393c27f754ad1ad2b15424b64203d506",
+    "reported_bytes": 2903986,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Evora_009.csv",
+    "sha": "ee5047dfa85e053aee07e1ed6e8610c003c5fae2",
+    "reported_bytes": 2918081,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 10,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Evora_012.csv",
+    "sha": "149635cf1f89445003b9eaca0cd4a6fa5a548e13",
+    "reported_bytes": 2906298,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 8,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Faro_312.csv",
+    "sha": "4bf3c6d28a68356a278c92ce05a350c006bed498",
+    "reported_bytes": 2930881,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Faro_313.csv",
+    "sha": "7f8268b85ac98cc279459db2207dc4f3359601af",
+    "reported_bytes": 2951680,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Guarda_063.csv",
+    "sha": "429ddf7eb0dcaca4e99dad3e67954acfacdcdb26",
+    "reported_bytes": 2922187,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 18,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Guarda_071.csv",
+    "sha": "98a80384ec6cda28fd1b23fadb51d54a9f5e3a4f",
+    "reported_bytes": 2953046,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Leiria_877.csv",
+    "sha": "b986627f3f535388dce18161c1a8653efcf148e6",
+    "reported_bytes": 2952287,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Leiria_878.csv",
+    "sha": "2b39ae7e724681111012f7d82917b26689bcce2d",
+    "reported_bytes": 2974896,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Porto_023.csv",
+    "sha": "f9421dcb2b654d234fcee154373a04833d871314",
+    "reported_bytes": 2956198,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Porto_058.csv",
+    "sha": "a0943b46870dc1fe516c3f5ff84dc4c47ab812a4",
+    "reported_bytes": 2918746,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Viseu_043.csv",
+    "sha": "9b5448089cc924e4574c66f3043a7bfcaa42c354",
+    "reported_bytes": 2840440,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  },
+  {
+    "path": "Inverters/inverter_Viseu_044.csv",
+    "sha": "7fa56702fdbd26c70dc9b10273d08f6a31aef23d",
+    "reported_bytes": 2981434,
+    "rows": 18590,
+    "duplicates": 0,
+    "invalid": 0,
+    "start": "2025-05-09 06:00:00",
+    "end": "2025-08-26 20:00:00"
+  }
+]

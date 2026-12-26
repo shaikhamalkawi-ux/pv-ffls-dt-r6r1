@@ -1,0 +1,20 @@
+{
+  "eligible_pair_days": 984,
+  "test_pair_days": 732,
+  "region_pairs": 9,
+  "source_files": 18,
+  "windows": 741,
+  "uncertainty_boxes": 3936,
+  "ledger_rows": 21960,
+  "certificates": 2223,
+  "flagged_regions": [
+    "Aveiro",
+    "Viseu"
+  ],
+  "negative_ac_slots": 2297,
+  "y_above_one": 53,
+  "sensitivity_rows": 3840,
+  "methods": 15,
+  "test_start": "2025-06-06",
+  "test_end": "2025-08-26"
+}

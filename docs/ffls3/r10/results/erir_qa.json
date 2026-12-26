@@ -1,0 +1,9 @@
+{
+  "signed_budget_oracle": 5997,
+  "reversed_input_constraints": 2911,
+  "perturbation_checks": 5997,
+  "independent_lp_boxes": 240,
+  "max_lp_error": 1.7763568394002505e-15,
+  "classification_checks": 2880,
+  "sampled_states": 57600
+}
