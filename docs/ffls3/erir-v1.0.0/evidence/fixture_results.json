@@ -1,0 +1,1820 @@
+[
+  {
+    "example": "manufacturing_pressure",
+    "mode": "guaranteed",
+    "budget": 0,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "161/2",
+    "dilation": "127/2",
+    "retained": 6,
+    "counts": {
+      "calibration": {
+        "guaranteed": 6,
+        "ambiguous": 0,
+        "impossible": 0
+      },
+      "holdout": {
+        "guaranteed": 4,
+        "ambiguous": 0,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "217",
+        "repaired_upper": "354",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "227",
+        "repaired_upper": "364",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "207",
+        "repaired_upper": "344",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "237",
+        "repaired_upper": "374",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "217",
+        "repaired_upper": "354",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "217",
+        "repaired_upper": "354",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "217",
+        "repaired_upper": "354",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "217",
+        "repaired_upper": "354",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "217",
+        "repaired_upper": "354",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "207",
+        "repaired_upper": "344",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "227",
+        "repaired_upper": "364",
+        "status": "impossible"
+      }
+    ]
+  },
+  {
+    "example": "manufacturing_pressure",
+    "mode": "guaranteed",
+    "budget": 1,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "15",
+    "dilation": "0",
+    "retained": 5,
+    "counts": {
+      "calibration": {
+        "guaranteed": 5,
+        "ambiguous": 0,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 2,
+        "ambiguous": 1,
+        "impossible": 2
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "215",
+        "repaired_upper": "225",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "225",
+        "repaired_upper": "235",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "205",
+        "repaired_upper": "215",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "235",
+        "repaired_upper": "245",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "215",
+        "repaired_upper": "225",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "215",
+        "repaired_upper": "225",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "215",
+        "repaired_upper": "225",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "215",
+        "repaired_upper": "225",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "215",
+        "repaired_upper": "225",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "205",
+        "repaired_upper": "215",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "225",
+        "repaired_upper": "235",
+        "status": "impossible"
+      }
+    ]
+  },
+  {
+    "example": "manufacturing_pressure",
+    "mode": "guaranteed",
+    "budget": 2,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "14",
+    "dilation": "0",
+    "retained": 4,
+    "counts": {
+      "calibration": {
+        "guaranteed": 4,
+        "ambiguous": 1,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 1,
+        "ambiguous": 1,
+        "impossible": 3
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "214",
+        "repaired_upper": "224",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "224",
+        "repaired_upper": "234",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "204",
+        "repaired_upper": "214",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "234",
+        "repaired_upper": "244",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "214",
+        "repaired_upper": "224",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "214",
+        "repaired_upper": "224",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "214",
+        "repaired_upper": "224",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "214",
+        "repaired_upper": "224",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "214",
+        "repaired_upper": "224",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "204",
+        "repaired_upper": "214",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "224",
+        "repaired_upper": "234",
+        "status": "impossible"
+      }
+    ]
+  },
+  {
+    "example": "manufacturing_pressure",
+    "mode": "possible",
+    "budget": 0,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "81",
+    "dilation": "59",
+    "retained": 6,
+    "counts": {
+      "calibration": {
+        "guaranteed": 0,
+        "ambiguous": 6,
+        "impossible": 0
+      },
+      "holdout": {
+        "guaranteed": 3,
+        "ambiguous": 1,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "222",
+        "repaired_upper": "350",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "232",
+        "repaired_upper": "360",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "212",
+        "repaired_upper": "340",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "242",
+        "repaired_upper": "370",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "222",
+        "repaired_upper": "350",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "222",
+        "repaired_upper": "350",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "222",
+        "repaired_upper": "350",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "222",
+        "repaired_upper": "350",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "222",
+        "repaired_upper": "350",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "212",
+        "repaired_upper": "340",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "232",
+        "repaired_upper": "360",
+        "status": "impossible"
+      }
+    ]
+  },
+  {
+    "example": "manufacturing_pressure",
+    "mode": "possible",
+    "budget": 1,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "10",
+    "dilation": "0",
+    "retained": 5,
+    "counts": {
+      "calibration": {
+        "guaranteed": 0,
+        "ambiguous": 5,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 0,
+        "ambiguous": 2,
+        "impossible": 3
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "220",
+        "repaired_upper": "230",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "200",
+        "repaired_upper": "210",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "230",
+        "repaired_upper": "240",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "200",
+        "repaired_upper": "210",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "220",
+        "repaired_upper": "230",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "manufacturing_pressure",
+    "mode": "possible",
+    "budget": 2,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "10",
+    "dilation": "0",
+    "retained": 5,
+    "counts": {
+      "calibration": {
+        "guaranteed": 0,
+        "ambiguous": 5,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 0,
+        "ambiguous": 2,
+        "impossible": 3
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "220",
+        "repaired_upper": "230",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "200",
+        "repaired_upper": "210",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "230",
+        "repaired_upper": "240",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "210",
+        "repaired_upper": "220",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "200",
+        "repaired_upper": "210",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "220",
+        "repaired_upper": "230",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "water_flow",
+    "mode": "guaranteed",
+    "budget": 0,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "121/20",
+    "dilation": "119/20",
+    "retained": 6,
+    "counts": {
+      "calibration": {
+        "guaranteed": 6,
+        "ambiguous": 0,
+        "impossible": 0
+      },
+      "holdout": {
+        "guaranteed": 5,
+        "ambiguous": 0,
+        "impossible": 0
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "41/10",
+        "repaired_upper": "17",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "51/10",
+        "repaired_upper": "18",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "31/10",
+        "repaired_upper": "16",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "81/10",
+        "repaired_upper": "21",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "61/10",
+        "repaired_upper": "19",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "31/10",
+        "repaired_upper": "16",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "41/10",
+        "repaired_upper": "17",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "51/10",
+        "repaired_upper": "18",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "31/10",
+        "repaired_upper": "16",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "71/10",
+        "repaired_upper": "20",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "61/10",
+        "repaired_upper": "19",
+        "status": "guaranteed"
+      }
+    ]
+  },
+  {
+    "example": "water_flow",
+    "mode": "guaranteed",
+    "budget": 1,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "1/2",
+    "dilation": "2/5",
+    "retained": 5,
+    "counts": {
+      "calibration": {
+        "guaranteed": 5,
+        "ambiguous": 0,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 3,
+        "ambiguous": 1,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "41/10",
+        "repaired_upper": "59/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "51/10",
+        "repaired_upper": "69/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "31/10",
+        "repaired_upper": "49/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "81/10",
+        "repaired_upper": "99/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "61/10",
+        "repaired_upper": "79/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "31/10",
+        "repaired_upper": "49/10",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "41/10",
+        "repaired_upper": "59/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "51/10",
+        "repaired_upper": "69/10",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "31/10",
+        "repaired_upper": "49/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "71/10",
+        "repaired_upper": "89/10",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "61/10",
+        "repaired_upper": "79/10",
+        "status": "guaranteed"
+      }
+    ]
+  },
+  {
+    "example": "water_flow",
+    "mode": "guaranteed",
+    "budget": 2,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "13/20",
+    "dilation": "1/4",
+    "retained": 4,
+    "counts": {
+      "calibration": {
+        "guaranteed": 4,
+        "ambiguous": 1,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 1,
+        "ambiguous": 3,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "22/5",
+        "repaired_upper": "59/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "27/5",
+        "repaired_upper": "69/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "17/5",
+        "repaired_upper": "49/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "42/5",
+        "repaired_upper": "99/10",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "32/5",
+        "repaired_upper": "79/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "17/5",
+        "repaired_upper": "49/10",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "22/5",
+        "repaired_upper": "59/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "27/5",
+        "repaired_upper": "69/10",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "17/5",
+        "repaired_upper": "49/10",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "37/5",
+        "repaired_upper": "89/10",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "32/5",
+        "repaired_upper": "79/10",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "water_flow",
+    "mode": "possible",
+    "budget": 0,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "121/20",
+    "dilation": "99/20",
+    "retained": 6,
+    "counts": {
+      "calibration": {
+        "guaranteed": 0,
+        "ambiguous": 6,
+        "impossible": 0
+      },
+      "holdout": {
+        "guaranteed": 2,
+        "ambiguous": 2,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "51/10",
+        "repaired_upper": "16",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "61/10",
+        "repaired_upper": "17",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "41/10",
+        "repaired_upper": "15",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "91/10",
+        "repaired_upper": "20",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "71/10",
+        "repaired_upper": "18",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "41/10",
+        "repaired_upper": "15",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "51/10",
+        "repaired_upper": "16",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "61/10",
+        "repaired_upper": "17",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "41/10",
+        "repaired_upper": "15",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "81/10",
+        "repaired_upper": "19",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "71/10",
+        "repaired_upper": "18",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "water_flow",
+    "mode": "possible",
+    "budget": 1,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "0",
+    "dilation": "0",
+    "retained": 5,
+    "counts": {
+      "calibration": {
+        "guaranteed": 0,
+        "ambiguous": 5,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 1,
+        "ambiguous": 2,
+        "impossible": 2
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "4",
+        "repaired_upper": "5",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "5",
+        "repaired_upper": "6",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "3",
+        "repaired_upper": "4",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "8",
+        "repaired_upper": "9",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "6",
+        "repaired_upper": "7",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "3",
+        "repaired_upper": "4",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "4",
+        "repaired_upper": "5",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "5",
+        "repaired_upper": "6",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "3",
+        "repaired_upper": "4",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "7",
+        "repaired_upper": "8",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "6",
+        "repaired_upper": "7",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "water_flow",
+    "mode": "possible",
+    "budget": 2,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "0",
+    "dilation": "0",
+    "retained": 5,
+    "counts": {
+      "calibration": {
+        "guaranteed": 0,
+        "ambiguous": 5,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 1,
+        "ambiguous": 2,
+        "impossible": 2
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "4",
+        "repaired_upper": "5",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "5",
+        "repaired_upper": "6",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "3",
+        "repaired_upper": "4",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "8",
+        "repaired_upper": "9",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "6",
+        "repaired_upper": "7",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "3",
+        "repaired_upper": "4",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "4",
+        "repaired_upper": "5",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "5",
+        "repaired_upper": "6",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "3",
+        "repaired_upper": "4",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "7",
+        "repaired_upper": "8",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "6",
+        "repaired_upper": "7",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "numerical_residual",
+    "mode": "guaranteed",
+    "budget": 0,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "-19/50",
+    "dilation": "43/100",
+    "retained": 6,
+    "counts": {
+      "calibration": {
+        "guaranteed": 6,
+        "ambiguous": 0,
+        "impossible": 0
+      },
+      "holdout": {
+        "guaranteed": 4,
+        "ambiguous": 0,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "-24/25",
+        "repaired_upper": "-1/20",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "-83/100",
+        "repaired_upper": "7/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "-91/100",
+        "repaired_upper": "0",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "-4/5",
+        "repaired_upper": "7/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "-43/50",
+        "repaired_upper": "1/20",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "-4/5",
+        "repaired_upper": "7/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "-89/100",
+        "repaired_upper": "1/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "-83/100",
+        "repaired_upper": "3/50",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "-21/25",
+        "repaired_upper": "1/20",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "-4/5",
+        "repaired_upper": "1/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "-17/20",
+        "repaired_upper": "9/100",
+        "status": "guaranteed"
+      }
+    ]
+  },
+  {
+    "example": "numerical_residual",
+    "mode": "guaranteed",
+    "budget": 1,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "7/200",
+    "dilation": "3/200",
+    "retained": 5,
+    "counts": {
+      "calibration": {
+        "guaranteed": 5,
+        "ambiguous": 0,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 2,
+        "ambiguous": 2,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "-13/100",
+        "repaired_upper": "-1/20",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "0",
+        "repaired_upper": "7/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "-2/25",
+        "repaired_upper": "0",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "3/100",
+        "repaired_upper": "7/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "-3/100",
+        "repaired_upper": "1/20",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "3/100",
+        "repaired_upper": "7/100",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "-3/50",
+        "repaired_upper": "1/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "0",
+        "repaired_upper": "3/50",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "-1/100",
+        "repaired_upper": "1/20",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "3/100",
+        "repaired_upper": "1/10",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "-1/50",
+        "repaired_upper": "9/100",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "numerical_residual",
+    "mode": "guaranteed",
+    "budget": 2,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "3/100",
+    "dilation": "1/100",
+    "retained": 4,
+    "counts": {
+      "calibration": {
+        "guaranteed": 4,
+        "ambiguous": 1,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 2,
+        "ambiguous": 2,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "-13/100",
+        "repaired_upper": "-3/50",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "0",
+        "repaired_upper": "3/50",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "-2/25",
+        "repaired_upper": "-1/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "3/100",
+        "repaired_upper": "3/50",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "-3/100",
+        "repaired_upper": "1/25",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "3/100",
+        "repaired_upper": "3/50",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "-3/50",
+        "repaired_upper": "0",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "0",
+        "repaired_upper": "1/20",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "-1/100",
+        "repaired_upper": "1/25",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "3/100",
+        "repaired_upper": "9/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "-1/50",
+        "repaired_upper": "2/25",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "numerical_residual",
+    "mode": "possible",
+    "budget": 0,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "-69/200",
+    "dilation": "73/200",
+    "retained": 6,
+    "counts": {
+      "calibration": {
+        "guaranteed": 2,
+        "ambiguous": 4,
+        "impossible": 0
+      },
+      "holdout": {
+        "guaranteed": 2,
+        "ambiguous": 2,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "-43/50",
+        "repaired_upper": "-2/25",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "-73/100",
+        "repaired_upper": "1/25",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "-81/100",
+        "repaired_upper": "-3/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "-7/10",
+        "repaired_upper": "1/25",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "-19/25",
+        "repaired_upper": "1/50",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "-7/10",
+        "repaired_upper": "1/25",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "-79/100",
+        "repaired_upper": "-1/50",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "-73/100",
+        "repaired_upper": "3/100",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "-37/50",
+        "repaired_upper": "1/50",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "-7/10",
+        "repaired_upper": "7/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "-3/4",
+        "repaired_upper": "3/50",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "numerical_residual",
+    "mode": "possible",
+    "budget": 1,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "1/50",
+    "dilation": "0",
+    "retained": 5,
+    "counts": {
+      "calibration": {
+        "guaranteed": 2,
+        "ambiguous": 3,
+        "impossible": 1
+      },
+      "holdout": {
+        "guaranteed": 2,
+        "ambiguous": 2,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "-13/100",
+        "repaired_upper": "-2/25",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "0",
+        "repaired_upper": "1/25",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "-2/25",
+        "repaired_upper": "-3/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "3/100",
+        "repaired_upper": "1/25",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "-3/100",
+        "repaired_upper": "1/50",
+        "status": "guaranteed"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "3/100",
+        "repaired_upper": "1/25",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "-3/50",
+        "repaired_upper": "-1/50",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "0",
+        "repaired_upper": "3/100",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "-1/100",
+        "repaired_upper": "1/50",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "3/100",
+        "repaired_upper": "7/100",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "-1/50",
+        "repaired_upper": "3/50",
+        "status": "ambiguous"
+      }
+    ]
+  },
+  {
+    "example": "numerical_residual",
+    "mode": "possible",
+    "budget": 2,
+    "calibration_n": 6,
+    "holdout_n": 5,
+    "shift": "0",
+    "dilation": "0",
+    "retained": 4,
+    "counts": {
+      "calibration": {
+        "guaranteed": 0,
+        "ambiguous": 4,
+        "impossible": 2
+      },
+      "holdout": {
+        "guaranteed": 1,
+        "ambiguous": 3,
+        "impossible": 1
+      }
+    },
+    "rows": [
+      {
+        "id": "cal-01",
+        "split": "calibration",
+        "repaired_lower": "-3/20",
+        "repaired_upper": "-1/10",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-02",
+        "split": "calibration",
+        "repaired_lower": "-1/50",
+        "repaired_upper": "1/50",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-03",
+        "split": "calibration",
+        "repaired_lower": "-1/10",
+        "repaired_upper": "-1/20",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-04",
+        "split": "calibration",
+        "repaired_lower": "1/100",
+        "repaired_upper": "1/50",
+        "status": "impossible"
+      },
+      {
+        "id": "cal-05",
+        "split": "calibration",
+        "repaired_lower": "-1/20",
+        "repaired_upper": "0",
+        "status": "ambiguous"
+      },
+      {
+        "id": "cal-06",
+        "split": "calibration",
+        "repaired_lower": "1/100",
+        "repaired_upper": "1/50",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-01",
+        "split": "holdout",
+        "repaired_lower": "-2/25",
+        "repaired_upper": "-1/25",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-02",
+        "split": "holdout",
+        "repaired_lower": "-1/50",
+        "repaired_upper": "1/100",
+        "status": "ambiguous"
+      },
+      {
+        "id": "hol-03",
+        "split": "holdout",
+        "repaired_lower": "-3/100",
+        "repaired_upper": "0",
+        "status": "impossible"
+      },
+      {
+        "id": "hol-04",
+        "split": "holdout",
+        "repaired_lower": "1/100",
+        "repaired_upper": "1/20",
+        "status": "guaranteed"
+      },
+      {
+        "id": "hol-05",
+        "split": "holdout",
+        "repaired_lower": "-1/25",
+        "repaired_upper": "1/25",
+        "status": "ambiguous"
+      }
+    ]
+  }
+]

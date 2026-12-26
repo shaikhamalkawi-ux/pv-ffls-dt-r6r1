@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite this exact software version and the associated conference paper when published."
+title: "ERIR Toolkit: Exact Robust Interval Repair for General Interval Compatibility Auditing"
+version: "1.0.0"
+date-released: 2026-12-27
+authors:
+  - family-names: Alsbakhi
+    given-names: Abdulhamid
+  - family-names: Malkawi
+    given-names: Ghassan
+    orcid: https://orcid.org/0000-0002-5320-7561
+  - family-names: Elsayed
+    given-names: Ahmed
+  - family-names: Alazzam
+    given-names: Ahmed
+  - family-names: Alwedyan
+    given-names: Hussien
+  - family-names: AlShalalfeh
+    given-names: Ashraf
+  - family-names: Ibrahim
+    given-names: Abdulwehab A.
+repository-code: https://github.com/shaikhamalkawi-ux/pv-ffls-dt-r6r1/tree/main/docs/ffls3/erir-v1.0.0
+license: CC0-1.0
+type: software

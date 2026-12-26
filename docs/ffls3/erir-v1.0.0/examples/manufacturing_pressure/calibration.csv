@@ -1,0 +1,7 @@
+id,base_lower,base_upper,measurement_lower,measurement_upper
+cal-01,200,210,220,224.0
+cal-02,210,220,228.0,232.0
+cal-03,190,200,210,214.0
+cal-04,220,230,237.0,243.0
+cal-05,200,210,220,225.0
+cal-06,200,210,350,354.0

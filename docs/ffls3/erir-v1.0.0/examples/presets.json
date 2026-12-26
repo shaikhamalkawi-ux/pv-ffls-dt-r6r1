@@ -1,0 +1,29 @@
+[
+  {
+    "id": "manufacturing_pressure",
+    "label": "Pressure calibration",
+    "unit": "kPa",
+    "note": "Machining station pressure; illustrative sensor/interval drift",
+    "calibration": "id,base_lower,base_upper,measurement_lower,measurement_upper\ncal-01,200,210,220,224.0\ncal-02,210,220,228.0,232.0\ncal-03,190,200,210,214.0\ncal-04,220,230,237.0,243.0\ncal-05,200,210,220,225.0\ncal-06,200,210,350,354.0\n",
+    "holdout": "id,base_lower,base_upper,measurement_lower,measurement_upper\nhol-01,200,210,220,223.0\nhol-02,200,210,225.0,233.0\nhol-03,200,210,300,310\nhol-04,190,200,212.0,215.0\nhol-05,210,220,215.0,223.0\n",
+    "budget": 1
+  },
+  {
+    "id": "water_flow",
+    "label": "Water flow",
+    "unit": "L/min",
+    "note": "Flow-meter estimate; illustrative interval disagreement",
+    "calibration": "id,base_lower,base_upper,measurement_lower,measurement_upper\ncal-01,4,5,4.4,5.8\ncal-02,5,6,5.8,6.9\ncal-03,3,4,3.8,4.5\ncal-04,8,9,8.1,9.1\ncal-05,6,7,6.7,7.5\ncal-06,3,4,15,16\n",
+    "holdout": "id,base_lower,base_upper,measurement_lower,measurement_upper\nhol-01,4,5,4.7,5.4\nhol-02,5,6,6.2,7.1\nhol-03,3,4,3.2,4.0\nhol-04,7,8,12,12.5\nhol-05,6,7,6.1,7.7\n",
+    "budget": 1
+  },
+  {
+    "id": "numerical_residual",
+    "label": "Numerical residual",
+    "unit": "dimensionless",
+    "note": "Numerical model residual with negative values",
+    "calibration": "id,base_lower,base_upper,measurement_lower,measurement_upper\ncal-01,-0.15,-0.1,-0.12,-0.07\ncal-02,-0.02,0.02,0.01,0.06\ncal-03,-0.1,-0.05,-0.06,-0.03\ncal-04,0.01,0.02,0.04,0.07\ncal-05,-0.05,0.0,-0.03,0.02\ncal-06,0.01,0.02,-0.8,-0.7\n",
+    "holdout": "id,base_lower,base_upper,measurement_lower,measurement_upper\nhol-01,-0.08,-0.04,-0.06,-0.02\nhol-02,-0.02,0.01,-0.01,0.06\nhol-03,-0.03,0.0,0.3,0.4\nhol-04,0.01,0.05,0.03,0.05\nhol-05,-0.04,0.04,-0.06,0.09\n",
+    "budget": 1
+  }
+]

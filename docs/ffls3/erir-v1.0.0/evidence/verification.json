@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "synthetic_examples": 3,
+  "calibration_per_example": 6,
+  "holdout_per_example": 5,
+  "exact_oracle_cases": 240,
+  "positive_unit_scaling_checks": 240,
+  "cross_language_full_output_parity": 18,
+  "python_unittest": "PASS",
+  "offline_package_install": "PASS",
+  "app_logic": "PASS",
+  "core_identical_to_r11": true,
+  "r11_paper_sha256": "76ae08da1972e22af2b0d0c64718ad89e9a48225e7e58b382ffefee7e4050405",
+  "doi_status": "deferred until conference acceptance as requested"
+}

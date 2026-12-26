@@ -1,0 +1,39 @@
+{
+  "title": "ERIR Toolkit: Exact Robust Interval Repair for General Interval Compatibility Auditing",
+  "upload_type": "software",
+  "description": "Portable exact rational interval repair and disjoint calibration/holdout audit, with Python and browser implementations and explicitly synthetic worked examples. R11 scientific baseline unchanged. Not a field-tested fault detector outside PV.",
+  "creators": [
+    {
+      "name": "Alsbakhi, Abdulhamid"
+    },
+    {
+      "name": "Malkawi, Ghassan",
+      "orcid": "0000-0002-5320-7561"
+    },
+    {
+      "name": "Elsayed, Ahmed"
+    },
+    {
+      "name": "Alazzam, Ahmed"
+    },
+    {
+      "name": "Alwedyan, Hussien"
+    },
+    {
+      "name": "AlShalalfeh, Ashraf"
+    },
+    {
+      "name": "Ibrahim, Abdulwehab A."
+    }
+  ],
+  "version": "1.0.0",
+  "license": "cc-zero",
+  "keywords": [
+    "interval arithmetic",
+    "robust optimization",
+    "calibration",
+    "uncertainty",
+    "reproducible research"
+  ],
+  "access_right": "open"
+}

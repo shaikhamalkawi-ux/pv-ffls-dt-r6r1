@@ -1,0 +1,16 @@
+test_closed_endpoints (test_toolkit.ToolkitTests.test_closed_endpoints) ... ok
+test_errors (test_toolkit.ToolkitTests.test_errors) ... ok
+test_fixtures (test_toolkit.ToolkitTests.test_fixtures) ... ok
+test_oracle_and_scaling (test_toolkit.ToolkitTests.test_oracle_and_scaling) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.088s
+
+OK
+PASS 18 Python/JS fixture parity cases: exact shift, dilation, repaired interval and status; invalid input rejected.
+Exact fractions: offset 3/100, dilation 1/100 3 / 4 15
+PASS R11 aggregate selector and export
+PASS app script, mode switch, invalid budget, table selectors and CSV generation (DOM stub, not live browser)
+PASS cross-domain selector, exact audit, invalid budget, export and preservation of R11 controls
+PASS offline package install and installed CLI smoke test
+PASS SPDX license metadata and offline installation with setuptools >=77
