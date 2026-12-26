@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "Please cite the R10 ERIR software and associated conference paper when using this method."
+message: "Please cite the R11 ERIR software and associated conference paper when using this method."
 title: "Exact Robust Interval Repair under Measurement Uncertainty: Fuzzy Photovoltaic Digital Twin Validation"
-version: "R10"
+version: "R11"
 date-released: 2026-12-27
 authors:
   - family-names: Alsbakhi
@@ -19,6 +19,6 @@ authors:
     given-names: Ashraf
   - family-names: Ibrahim
     given-names: Abdulwehab A.
-repository-code: https://github.com/shaikhamalkawi-ux/pv-ffls-dt-r6r1/tree/main/docs/ffls3/r10
+repository-code: https://github.com/shaikhamalkawi-ux/pv-ffls-dt-r6r1/tree/main/docs/ffls3/r11
 license: CC0-1.0
 type: software
