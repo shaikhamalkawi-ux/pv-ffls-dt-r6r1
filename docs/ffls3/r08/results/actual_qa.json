@@ -1,0 +1,11 @@
+{
+  "observed_robust_certificates": 2031,
+  "observed_deletion_rows": 18956,
+  "new_prediction_rows": 168670,
+  "max_score_error": {
+    "0.05": 4.547473508864641e-13,
+    "0.1": 4.547473508864641e-13,
+    "0.2": 4.547473508864641e-13
+  },
+  "status": "PASS"
+}
