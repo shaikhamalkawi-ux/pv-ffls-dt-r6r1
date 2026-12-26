@@ -1,0 +1,60 @@
+{
+  "hashes": {
+    "dt2_electrical_production_inverter_1_with_faults.csv": {
+      "bytes": 202733474,
+      "md5": "79f7ca4af39347cf890b47f2b541e5f5",
+      "sha256": "ba2e1f0b4f19663987138f585fce22f74b79b366b39b29e1655c2ee6dbe6a883"
+    },
+    "dt3_electrical_production_inverter_2.csv": {
+      "bytes": 189397065,
+      "md5": "5c8f9325643556d1487db20dc6b77cfb",
+      "sha256": "91e6ac2563e558b37f58b48c1e626c5bd5cfd3aaee02deaaf244eea44fa9ff77"
+    }
+  },
+  "source_rows": [
+    2988814,
+    2988814
+  ],
+  "paired": 2988814,
+  "finite_channels": 2988804,
+  "eligible_slots": 2199517,
+  "start": "2021-10-01 14:10:02+04:00",
+  "end": "2023-04-13 17:42:27+04:00",
+  "negative_ac_slots": 0,
+  "all_codes": {
+    "0.0": 2904289,
+    "4.0": 61297,
+    "1.0": 6318,
+    "3.2": 6292,
+    "2.3": 3287,
+    "2.2": 2460,
+    "2.1": 2148,
+    "nan": 6,
+    "3.1": 2717
+  },
+  "eligible_codes": {
+    "0.0": 2132505,
+    "4.0": 51234,
+    "3.2": 6292,
+    "2.2": 2293,
+    "2.3": 2188,
+    "2.1": 2143,
+    "1.0": 150,
+    "nan": 3,
+    "3.1": 2709
+  },
+  "daily": 440,
+  "windows": 7459,
+  "daily_shaded_counts": {
+    "no imposed shading": 417,
+    "mixed": 17,
+    "unknown": 3,
+    "all shaded": 3
+  },
+  "window_shaded_counts": {
+    "no imposed shading": 7226,
+    "all shaded": 203,
+    "mixed": 27,
+    "unknown": 3
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "daily_eligible": 440,
+  "daily_test": 412,
+  "half_hour_test": 7019,
+  "cal_start": "2021-10-01",
+  "cal_end": "2021-11-16",
+  "test_start": "2021-11-17",
+  "test_end": "2023-04-13",
+  "daily_boxes": 1760,
+  "half_hour_boxes": 7019,
+  "oracle_checks": 3304,
+  "predictions": 86273,
+  "cal_label_counts": {
+    "no imposed shading": 28
+  },
+  "test_label_counts": {
+    "no imposed shading": 389,
+    "mixed": 17,
+    "unknown": 3,
+    "all shaded": 3
+  },
+  "half_label_counts": {
+    "no imposed shading": 6786,
+    "all shaded": 203,
+    "mixed": 27,
+    "unknown": 3
+  },
+  "fixed_parameters": {
+    "frozen": [
+      0.0,
+      0.0,
+      0
+    ],
+    "full": [
+      -0.0009448923644375595,
+      0.006804471658368162,
+      28
+    ],
+    "point": [
+      -0.003922914193035049,
+      0.0038264498297706723,
+      27
+    ],
+    "P0.0025": [
+      -0.0029306186251030148,
+      0.0,
+      27
+    ],
+    "G0.0025": [
+      -0.0038789277441922715,
+      0.008665148033434846,
+      27
+    ],
+    "P0.005": [
+      0.0,
+      0.0,
+      28
+    ],
+    "G0.005": [
+      -0.0038107460997900628,
+      0.013504187145321032,
+      27
+    ],
+    "P0.01": [
+      0.0,
+      0.0,
+      28
+    ],
+    "G0.01": [
+      -0.0036017797367532693,
+      0.02318401412450176,
+      27
+    ]
+  },
+  "y_above_one_daily": 0,
+  "y_above_one_half": 84
+}

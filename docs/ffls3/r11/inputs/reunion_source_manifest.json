@@ -1,0 +1,303 @@
+{
+  "doi": "10.5281/zenodo.7828879",
+  "license": "CC BY 4.0",
+  "part_limit_uncompressed_bytes": 16777216,
+  "sources": {
+    "dt2_electrical_production_inverter_1_with_faults.csv": {
+      "columns": [
+        "time",
+        "Fault",
+        "Ia",
+        "Ig",
+        "Eg",
+        "Fg",
+        "Pg",
+        "Va",
+        "Vg"
+      ],
+      "data_rows": 2988814,
+      "lossless_reassembly": "PASS",
+      "original": {
+        "bytes": 202733474,
+        "md5": "79f7ca4af39347cf890b47f2b541e5f5",
+        "sha256": "ba2e1f0b4f19663987138f585fce22f74b79b366b39b29e1655c2ee6dbe6a883"
+      },
+      "parts": [
+        {
+          "compressed": {
+            "bytes": 2304674,
+            "md5": "d03038ea1dce88fa9801dddcc9be1f68",
+            "sha256": "20127b30a1afcf72571719bad3ae003a714cae6a1fb2fe0c6ca775d90ca34076"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part001.csv.gz",
+          "original_data_bytes": 16777210,
+          "rows": 247077
+        },
+        {
+          "compressed": {
+            "bytes": 2291501,
+            "md5": "6dae6676ba0ffd7649914667fe9cf058",
+            "sha256": "816e70470a6e0eac784d72d8cb6e67c8ac3ba237de8558e0a6f1fb324b1e040b"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part002.csv.gz",
+          "original_data_bytes": 16777161,
+          "rows": 247525
+        },
+        {
+          "compressed": {
+            "bytes": 2319397,
+            "md5": "1a6632d7ff2ec79c45375c61d8c5ee80",
+            "sha256": "847151e7a777fae5af02ba69499b1ef137cd4f494042051a4f9657845894e808"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part003.csv.gz",
+          "original_data_bytes": 16777150,
+          "rows": 247865
+        },
+        {
+          "compressed": {
+            "bytes": 2302893,
+            "md5": "422d95fe525cef46a0266bed09c9af4b",
+            "sha256": "02ce64ec05ce3fd21c5805b729055a82618b7bb35f7fbd6437c3b3a75e4baa08"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part004.csv.gz",
+          "original_data_bytes": 16777198,
+          "rows": 247210
+        },
+        {
+          "compressed": {
+            "bytes": 2407028,
+            "md5": "bc495f7e347d51d727ece94405c84e8e",
+            "sha256": "53de56cd2a5b1ffa07e93a5b372a8fe3d3c862b1cf6507a85ea57cde47da0b88"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part005.csv.gz",
+          "original_data_bytes": 16777161,
+          "rows": 247227
+        },
+        {
+          "compressed": {
+            "bytes": 2321338,
+            "md5": "bafa42dd3dbe6ccc88b3e8140e68ae40",
+            "sha256": "0fdce9425e13bf9d483d41aeb6d3445512f6e3faa19f3fdd404e2e5f61d56f77"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part006.csv.gz",
+          "original_data_bytes": 16777151,
+          "rows": 247276
+        },
+        {
+          "compressed": {
+            "bytes": 2383123,
+            "md5": "767cf2b46f4842de450e48d222776a32",
+            "sha256": "2fe1423a04bbcf6b4705b365927cd70d2ebba006f5174bff5fb211e62f864daa"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part007.csv.gz",
+          "original_data_bytes": 16777205,
+          "rows": 247097
+        },
+        {
+          "compressed": {
+            "bytes": 2301801,
+            "md5": "41c11f77ab22dba511832c19cf583d04",
+            "sha256": "9f0863d171ec73a13acb64b4210c06e50042d5737f1e9f4699490e2c084d4000"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part008.csv.gz",
+          "original_data_bytes": 16777206,
+          "rows": 247180
+        },
+        {
+          "compressed": {
+            "bytes": 2308177,
+            "md5": "f442c855b33f341f18b944efd8e263cf",
+            "sha256": "edb755a04b658e206ba10774fddd76b48c602d0b8ea566cd4bd829bc7a5464ca"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part009.csv.gz",
+          "original_data_bytes": 16777178,
+          "rows": 247499
+        },
+        {
+          "compressed": {
+            "bytes": 2310094,
+            "md5": "9f5cec77e7b7523479f3783e29e1725f",
+            "sha256": "7cb0381b0919392bba2d7272da0b480d99553e61d12d204228a77b852bdb35d1"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part010.csv.gz",
+          "original_data_bytes": 16777176,
+          "rows": 247634
+        },
+        {
+          "compressed": {
+            "bytes": 2311025,
+            "md5": "fb0f87fbada2fb133bf561dab73f346f",
+            "sha256": "cf7033481f01c9c9d3d6e9d99c5cbaaa0eb1016bfb78207778989b578e99cd09"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part011.csv.gz",
+          "original_data_bytes": 16777154,
+          "rows": 247217
+        },
+        {
+          "compressed": {
+            "bytes": 2307346,
+            "md5": "39aa43a1c9b7e5b067b4479ee0d593ce",
+            "sha256": "f879d77428cc62065f0872e8cf323636e1ee3f67040238514a617cc3f021ed2f"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part012.csv.gz",
+          "original_data_bytes": 16777168,
+          "rows": 247277
+        },
+        {
+          "compressed": {
+            "bytes": 185566,
+            "md5": "fe46285521dbd0c4c15f4dc68479356a",
+            "sha256": "e42dd2a0c6cec440b9372b7ec5b444ddbd96e02595bbbbf4bb8c31c886388e9d"
+          },
+          "name": "dt2_electrical_production_inverter_1_with_faults.part013.csv.gz",
+          "original_data_bytes": 1407324,
+          "rows": 20730
+        }
+      ],
+      "source": "dt2_electrical_production_inverter_1_with_faults.csv"
+    },
+    "dt3_electrical_production_inverter_2.csv": {
+      "columns": [
+        "time",
+        "Ia",
+        "Ig",
+        "Eg",
+        "Fg",
+        "Pg",
+        "Va",
+        "Vg"
+      ],
+      "data_rows": 2988814,
+      "lossless_reassembly": "PASS",
+      "original": {
+        "bytes": 189397065,
+        "md5": "5c8f9325643556d1487db20dc6b77cfb",
+        "sha256": "91e6ac2563e558b37f58b48c1e626c5bd5cfd3aaee02deaaf244eea44fa9ff77"
+      },
+      "parts": [
+        {
+          "compressed": {
+            "bytes": 2171951,
+            "md5": "2e13d7656a134ed76fa93a2dafa5cc0a",
+            "sha256": "a66cfe6a8853ce38c6021a364885d7bd1454e5999dcf2abe3c661086c56ae25b"
+          },
+          "name": "dt3_electrical_production_inverter_2.part001.csv.gz",
+          "original_data_bytes": 16777213,
+          "rows": 264280
+        },
+        {
+          "compressed": {
+            "bytes": 2092621,
+            "md5": "98c87f8b4549af0406346b8306667c0f",
+            "sha256": "0ec86e869b3d11ea5341051a674b8925d7cdda1730851c2b8b996873d10546d8"
+          },
+          "name": "dt3_electrical_production_inverter_2.part002.csv.gz",
+          "original_data_bytes": 16777214,
+          "rows": 265059
+        },
+        {
+          "compressed": {
+            "bytes": 2126219,
+            "md5": "70329aa64f238cb04ef9ac668c8b389a",
+            "sha256": "7903fec1f1b93a55b9b3912ac66f975f5c69e19353d518a17cfae916dfd5a9f8"
+          },
+          "name": "dt3_electrical_production_inverter_2.part003.csv.gz",
+          "original_data_bytes": 16777181,
+          "rows": 265037
+        },
+        {
+          "compressed": {
+            "bytes": 2121986,
+            "md5": "3cb2e1078e1e109eed33399642eb9a5e",
+            "sha256": "6414c49a6d79698c818d3b73512284e535ccf1ccf39323b91e24d0cabff93ccc"
+          },
+          "name": "dt3_electrical_production_inverter_2.part004.csv.gz",
+          "original_data_bytes": 16777204,
+          "rows": 264739
+        },
+        {
+          "compressed": {
+            "bytes": 2132654,
+            "md5": "56aee1808205bc70b9db8500414c1b5e",
+            "sha256": "ad39ceae93901a5b35c23929e3796582a9a8bdb2d0d37c708a8f1aad601bf655"
+          },
+          "name": "dt3_electrical_production_inverter_2.part005.csv.gz",
+          "original_data_bytes": 16777169,
+          "rows": 264643
+        },
+        {
+          "compressed": {
+            "bytes": 2176252,
+            "md5": "0fda1a542f7d961620d87d15257ac610",
+            "sha256": "200f59cf25bdf9f0cad6fd3617b1aa1f3bf92a7ddd00559bfd106af8d71d4ed4"
+          },
+          "name": "dt3_electrical_production_inverter_2.part006.csv.gz",
+          "original_data_bytes": 16777176,
+          "rows": 264519
+        },
+        {
+          "compressed": {
+            "bytes": 2176780,
+            "md5": "0a5fb63822d0db222c3a15ef5e590e39",
+            "sha256": "1d0ca52dc75bdfce45110c39386a63f7181006512ad4b76e2bdb20b0f4b1f17d"
+          },
+          "name": "dt3_electrical_production_inverter_2.part007.csv.gz",
+          "original_data_bytes": 16777186,
+          "rows": 263829
+        },
+        {
+          "compressed": {
+            "bytes": 2183443,
+            "md5": "3b67e4827a4405922627e546f7040bc8",
+            "sha256": "c27081a8e2ddb7007816c3f455037fb300938bf279b61a97f7e448ea715384bd"
+          },
+          "name": "dt3_electrical_production_inverter_2.part008.csv.gz",
+          "original_data_bytes": 16777215,
+          "rows": 264756
+        },
+        {
+          "compressed": {
+            "bytes": 2102556,
+            "md5": "20d0e65093ef2c80d265bbcf202bc401",
+            "sha256": "2740cc0aee9d6188d6492fae390b689260aeb49d206d3486c2fe1c3d118f11ea"
+          },
+          "name": "dt3_electrical_production_inverter_2.part009.csv.gz",
+          "original_data_bytes": 16777192,
+          "rows": 265019
+        },
+        {
+          "compressed": {
+            "bytes": 2079112,
+            "md5": "20c4ecd0784237550a250b303e37cc2e",
+            "sha256": "ef8b74b22c8460e0ae800f3118212558480a4792007b7f53a7a30ba1c44a03bf"
+          },
+          "name": "dt3_electrical_production_inverter_2.part010.csv.gz",
+          "original_data_bytes": 16777167,
+          "rows": 265218
+        },
+        {
+          "compressed": {
+            "bytes": 2077635,
+            "md5": "2ebaa968ce77423ce28a206aa1e47a68",
+            "sha256": "52c7c02a7960c7c7f8a9d788fa08463589f365bc52fe42962c3ffe0a5983f214"
+          },
+          "name": "dt3_electrical_production_inverter_2.part011.csv.gz",
+          "original_data_bytes": 16777183,
+          "rows": 265086
+        },
+        {
+          "compressed": {
+            "bytes": 567742,
+            "md5": "f677b88f2f12a6aa7aef5c83e0808e8b",
+            "sha256": "247ca2f8d77488a652799ef902918671ca5fabc12549289083ad751dd6f6ea3d"
+          },
+          "name": "dt3_electrical_production_inverter_2.part012.csv.gz",
+          "original_data_bytes": 4847939,
+          "rows": 76629
+        }
+      ],
+      "source": "dt3_electrical_production_inverter_2.csv"
+    }
+  },
+  "split_format": "gzip CSV with repeated header; reconstruct original by skipping first header of each part after part 1"
+}

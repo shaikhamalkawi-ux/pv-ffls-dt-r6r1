@@ -1,0 +1,9 @@
+{
+  "lp_boxes": 79,
+  "max_lp_error": 3.725318664660193e-16,
+  "exact_attenuation_checks": 500,
+  "ledger_rows": 86273,
+  "max_score_error": 6.679101716144942e-13,
+  "temporal_leakage": 0,
+  "status_consistency": "PASS"
+}
