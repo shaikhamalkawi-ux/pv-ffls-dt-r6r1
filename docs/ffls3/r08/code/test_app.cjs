@@ -1,0 +1,11 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const h=fs.readFileSync('R08/public/r08.html','utf8');const core=h.match(/<script id="core">([\s\S]*?)<\/script>/)[1];
+const context=vm.createContext({});vm.runInContext(core,context);
+let a=context.solveRobust([[0.95,0.95,0.96],[0.95,0.95,0.96],[-10,0.95,0.96]],1);assert.equal(a.retained,2);assert(Math.abs(a.w)<1e-10);
+let b=context.solveRobust([[0.95,0.95,0.96],[0.95,0.95,0.96],[-10,0.95,0.96]],0);assert(b.w>5);
+assert.equal(context.classify(.97,.98,.96,.05,true),'ABOVE');
+assert.equal(context.classify(.90,.91,.96,.05,true),'BELOW');
+assert.equal(context.classify(.9,.99,.96,.05,true),'ABSTAIN — width cap exceeded');
+assert.equal(context.classify(.9,.99,.96,.05,false),'WITHHOLD PHYSICAL CLAIM');
+assert.throws(()=>context.solveRobust([[1,2,1]],0));
+console.log('PASS: robust outlier, full repair, ABOVE, BELOW, cap, metering, invalid row (7 checks).');
