@@ -47,3 +47,8 @@ python scripts/reproduce_mechanism_widths.py
 ```
 
 The expected checks reproduce the PV center state, the closure-preserving alpha-cut certificate, and the mechanism-width summaries from the included derived tables.
+
+
+## Exact Robust Interval Repair — FFLS3 conference study
+
+Latest public release: **R13 engineer workbench** ([application](https://shaikhamalkawi-ux.github.io/pv-ffls-dt-r6r1/ffls3/r13.html) · [guide and code](docs/ffls3/r13/README.md)). R12 and prior evidence remain available under `docs/ffls3/`. No private historical inputs or new manuscript are redistributed in R13.

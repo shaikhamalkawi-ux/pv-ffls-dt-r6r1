@@ -1,0 +1,1 @@
+PASS 28 checks: full exact Python/JS audit, R12 replay, leakage isolation, validation, threshold rules, CSV, generated and independently compressed XLSX, rejected formulas and malformed XLSX. XML DOM adapter in Node; generated XLSX checked with openpyxl.

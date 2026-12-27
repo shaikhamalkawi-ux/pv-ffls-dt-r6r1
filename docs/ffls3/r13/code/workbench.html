@@ -1,0 +1,33 @@
+<section id="engineerWorkbench">
+<style>
+#engineerWorkbench .tableinput{width:100%;min-width:90px;padding:7px;border:1px solid #bbc9d4;border-radius:4px;font:inherit;background:#fff;color:#162538}
+#engineerWorkbench .tableinput.id{min-width:126px}
+#engineerWorkbench .tableinput.split{min-width:82px}
+#engineerWorkbench td{padding:5px}#engineerWorkbench .row-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+#engineerWorkbench .result-status{font-weight:bold;color:#174a6c}
+#engineerWorkbench .step{font-size:16px;margin:20px 0 8px}
+#engineerWorkbench .controls{align-items:end;flex-wrap:wrap}
+#engineerWorkbench .controls input,#engineerWorkbench .controls select{min-width:100px;max-width:200px}
+#engineerWorkbench #engGrid td:last-child button{font-size:12px;padding:5px}
+#engineerWorkbench #engFile{max-width:100%}
+#engineerWorkbench .scroll{max-height:410px;overflow:auto}
+#engineerWorkbench th{position:sticky;top:0;background:#eef4f7;z-index:1;color:#173344}
+</style>
+<h2>Engineer workbench (R13)</h2>
+<p>Enter your measurements, choose the commissioning and test rows, and generate an exact compatibility and threshold-decision report. No mathematical notation or JSON input is required. Files are processed in this browser and are not uploaded.</p>
+<h3 class="step">1. Choose input and load data</h3>
+<div class="controls"><div><label for="engMode">Input type</label><select id="engMode"><option value="pv">Paired PV inverters — power sums</option><option value="generic">Any domain — fixed intervals</option></select></div><div><label for="engFile">Import CSV or Excel (.xlsx)</label><input id="engFile" type="file" accept=".csv,.xlsx"></div><button id="engSample">Load example</button><button id="engExcelSample" class="alt">Load Excel example</button></div>
+<p id="engHelp" class="muted"></p>
+<div class="row-actions"><button id="engAdd" class="alt">Add row</button><button id="engBlank" class="alt">Clear table</button><button id="engCsvTemplate" class="alt">Download CSV template</button><button id="engXlsxTemplate" class="alt">Download Excel template</button><button id="engInputExport" class="alt">Download current inputs</button></div>
+<p id="engImport" role="status" class="muted"></p><div class="scroll"><table><thead id="engHead"></thead><tbody id="engGrid"></tbody></table></div>
+<h3 class="step">2. Set the decision policy</h3>
+<div class="controls"><div><label for="engTarget">Fit for</label><select id="engTarget"><option value="G">Guaranteed compatibility</option><option value="P">Possible compatibility</option></select></div><div><label for="engBudget">Allowed calibration exceptions</label><input id="engBudget" inputmode="numeric" value="1"></div><div id="engRadiusWrap"><label for="engRadius">Channel radius (%)</label><input id="engRadius" inputmode="decimal" value="0.5"></div><div><label for="engThreshold" id="engThresholdLabel">Threshold (%)</label><input id="engThreshold" inputmode="decimal" value="95"></div><div><label for="engCap" id="engCapLabel">Width cap (pp)</label><input id="engCap" inputmode="decimal" value="3"></div><div id="engUnitWrap" hidden><label for="engUnit">Unit label</label><input id="engUnit" value="units"></div><button id="engRun">Audit data</button></div>
+<p class="muted">Threshold is optional; a threshold requires a width cap. Specify both before looking at test outcomes. Calibration rows (cal) must come first; verify the actual chronology yourself. The PV radius is an illustrative uncertainty box, not a device specification.</p>
+<p id="engError" class="error" role="alert"></p>
+<h3 class="step">3. Read the decision</h3>
+<p id="engSummary" class="note" role="status">Run the audit to see the results.</p>
+<div class="scroll"><table><thead><tr><th>ID</th><th>Nominal</th><th>Lower</th><th>Upper</th><th>Width</th><th>Box status</th><th>Threshold</th><th>Reason</th></tr></thead><tbody id="engResults"></tbody></table></div>
+<p class="muted">Guaranteed = every state in the stated uncertainty set is compatible; ambiguous = some states only; impossible = none. Threshold decisions concern the repaired <em>nominal</em> envelope, not a diagnosis, safety guarantee, or future statistical coverage. An incompatible or ambiguous reading needs separate engineering review.</p>
+<div class="row-actions"><button id="engReport" disabled>Download decision report (HTML)</button><button id="engExportCsv" disabled class="alt">Export decisions (CSV)</button><button id="engExact" disabled class="alt">Export exact audit (JSON)</button><a href="https://github.com/shaikhamalkawi-ux/pv-ffls-dt-r6r1/tree/main/docs/ffls3/r13">Quick-start guide and Python code</a></div>
+<p class="muted">PV sample: 28 real commissioning days and 17 Nov 2021, derived from <a href="https://doi.org/10.5281/zenodo.7828879">Graillet et al., La Réunion v3</a>, CC BY 4.0. Power sums are not integrated energy. The fixed interval example is synthetic, intended only to demonstrate the interface in another domain.</p>
+</section>
