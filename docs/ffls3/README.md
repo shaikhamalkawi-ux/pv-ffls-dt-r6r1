@@ -1,6 +1,10 @@
 # When Can a PV Digital Twin Certify a Ratio?
 FFLS3 R02 | 25 December 2026 | Manuscript companion (not submitted).
 
+**Latest conference companion: [R12: two real La Réunion worked examples](r12/README.md) · [Guided application](https://shaikhamalkawi-ux.github.io/pv-ffls-dt-r6r1/ffls3/r12.html) · [ERIR Toolkit v1.0.0](erir-v1.0.0/README.md).**
+
+The original R02 reproduction instructions follow unchanged.
+
 [Interactive calculator](https://shaikhamalkawi-ux.github.io/pv-ffls-dt-r6r1/ffls3/)
 
 ## Reproduce

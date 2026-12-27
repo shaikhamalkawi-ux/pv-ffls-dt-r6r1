@@ -1,0 +1,3 @@
+Original code: CC0 1.0 Universal — https://creativecommons.org/publicdomain/zero/1.0/.
+Source-derived fixture and adapted numerical data: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/.
+Attribution: A. Graillet, C. Lebreton, C. Tang, F. Kbidi, T. Jegado, C. Damour, M. Benne; Electrical production data of a domestic grid-connected rooftop PV plant in normal and shading faults conditions associated with solar and meteorological data in a tropical climate. Dataset v3: https://doi.org/10.5281/zenodo.7828879 ; article https://doi.org/10.1016/j.dib.2022.108723 . Adaptation: 28-day signed residual constraints and two selected aggregate summaries; no original raw samples redistributed.

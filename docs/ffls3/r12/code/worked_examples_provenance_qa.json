@@ -1,0 +1,62 @@
+{
+  "input_sha256": {
+    "inputs/reunion_day.csv": "109192abf28a24d89bd1c4bb45bcfa619035407e97db9099073fe1f2ef28842a",
+    "inputs/reunion_window.csv": "09d0126bfded55114662fa8e0f89120b0129d1f9ab87cb1af130cedf8720b609",
+    "inputs/frozen_vertices.json": "7b6c263d00349eea7f55a743efeef100e3c2d792c9ebeb678313bcb6a2c48107",
+    "results/reunion_ledger.csv.gz": "8a7390b3fd192e54ae7038146f0197aed61bf39fd00d828541c6a13e7c8bdeac",
+    "results/reunion_qa.json": "f1e84cafe22ad37d29f957ac817e4a6dca1af8c4cfa8c88c97e0cfc1d1a3626f"
+  },
+  "exact_calibration_oracle_checks": 2,
+  "archive_calibration_matches": 2,
+  "archive_test_method_matches": 6,
+  "checks": [
+    {
+      "case": "first_test_day",
+      "method": "frozen",
+      "max_numeric_abs_error": 1.1102230246251565e-16,
+      "status": "ambiguous",
+      "status_matches": true,
+      "nominal_coverage_matches": true
+    },
+    {
+      "case": "first_test_day",
+      "method": "point",
+      "max_numeric_abs_error": 4.218847493575595e-15,
+      "status": "ambiguous",
+      "status_matches": true,
+      "nominal_coverage_matches": true
+    },
+    {
+      "case": "first_test_day",
+      "method": "G0.005",
+      "max_numeric_abs_error": 1.0658141036401503e-14,
+      "status": "guaranteed",
+      "status_matches": true,
+      "nominal_coverage_matches": true
+    },
+    {
+      "case": "first_fully_shaded_window",
+      "method": "frozen",
+      "max_numeric_abs_error": 6.439293542825908e-15,
+      "status": "ambiguous",
+      "status_matches": true,
+      "nominal_coverage_matches": true
+    },
+    {
+      "case": "first_fully_shaded_window",
+      "method": "point",
+      "max_numeric_abs_error": 1.0880185641326534e-14,
+      "status": "ambiguous",
+      "status_matches": true,
+      "nominal_coverage_matches": true
+    },
+    {
+      "case": "first_fully_shaded_window",
+      "method": "G0.005",
+      "max_numeric_abs_error": 1.7319479184152442e-14,
+      "status": "ambiguous",
+      "status_matches": true,
+      "nominal_coverage_matches": true
+    }
+  ]
+}
